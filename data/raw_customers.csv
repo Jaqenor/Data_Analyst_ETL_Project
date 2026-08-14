@@ -1,0 +1,1201 @@
+customer_id,customer_name,email,region,customer_segment
+CUST_00001,Maria Martin,customer1@example.com,Varna,Small Business
+CUST_00002,Emma Wilson,customer2@example.com,Varna,Corporate
+CUST_00003,Michael Clark,customer3@example.com,Ruse,Corporate
+CUST_00004,Maria Jackson,customer4@example.com,Burgas,Corporate
+CUST_00005,George Ivanova,customer5@example.com,Sofia,Corporate
+CUST_00006,Ivan Walker,customer6@example.com,Sofia,Consumer
+CUST_00007,James Martin,customer7@example.com,Varna,Small Business
+CUST_00008,James Martin,customer8@example.com,Plovdiv,Consumer
+CUST_00009,Ivan Petrov,customer9@example.com,Sofia,Consumer
+CUST_00010,Victor Moore,customer10@example.com,Plovdiv,Corporate
+CUST_00011,Ivan Miller,customer11@example.com,Burgas,Small Business
+CUST_00012,Anna Lewis,customer12@example.com,Ruse,VIP
+CUST_00013,Olivia Thomas,customer13@example.com,Varna,Consumer
+CUST_00014,Michael Lee,customer14@example.com,Plovdiv,Consumer
+CUST_00015,Ivan Wilson,customer15@example.com,Sofia,Consumer
+CUST_00016,Laura Brown,customer16@example.com,Plovdiv,Consumer
+CUST_00017,Maria Anderson,customer17@example.com,Sofia,Consumer
+CUST_00018,Mila Ivanova,customer18@example.com,Varna,Consumer
+CUST_00019,Mila Lee,customer19@example.com,Varna,Consumer
+CUST_00020,Elena Thomas,customer20@example.com,Sofia,Corporate
+CUST_00021,Anna Martin,customer21@example.com,Sofia,Consumer
+CUST_00022,James Miller,customer22@example.com,Sofia,Consumer
+CUST_00023,Maria Walker,customer23@example.com,Stara Zagora,Corporate
+CUST_00024,Michael Clark,,Varna,Consumer
+CUST_00025,Emma Martin,customer25@example.com,Sofia,Corporate
+CUST_00026,Olivia Dimitrov,customer26@example.com,Stara Zagora,Small Business
+CUST_00027,Sofia Moore,customer27@example.com,Plovdiv,Consumer
+CUST_00028,Laura Smith,customer28@example.com,Plovdiv,Small Business
+CUST_00029,Ivan Dimitrov,customer29@example.com,Stara Zagora,Small Business
+CUST_00030,James Jackson,customer30@example.com,Sofia,Corporate
+CUST_00031,Stefan White,customer31@example.com,Sofia,Corporate
+CUST_00032,Sofia Walker,customer32@example.com,Varna,Small Business
+CUST_00033,Michael Garcia,customer33@example.com,Sofia,Small Business
+CUST_00034,Stefan Miller,customer34@example.com,Varna,Consumer
+CUST_00035,Maria Moore,customer35@example.com,Sofia,Small Business
+CUST_00036,Olivia Dimitrov,customer36@example.com,Sofia,VIP
+CUST_00037,Laura Petrov,customer37@example.com,Sofia,Small Business
+CUST_00038,EMMA MOORE,,Plovdiv,Small Business
+CUST_00039,Daniel Brown,,Sofia,Consumer
+CUST_00040,Nikol Jackson,customer40@example.com,Sofia,Corporate
+CUST_00041,Stefan Wilson,customer41@example.com,Ruse,VIP
+CUST_00042,Anna Lee,customer42@example.com,Sofia,Consumer
+CUST_00043,Alexander White,customer43@example.com,Sofia,Consumer
+CUST_00044,Maria Garcia,customer44@example.com,Sofia,Consumer
+CUST_00045,Olivia Lee,customer45@example.com,Sofia,Consumer
+CUST_00046,Michael Lee,,Sofia,Small Business
+CUST_00047,VICTOR MILLER,customer47@example.com,Varna,Consumer
+CUST_00048,Mila Johnson,customer48@example.com,Sofia,Consumer
+CUST_00049,George Jackson,customer49@example.com,Stara Zagora,Small Business
+CUST_00050,Alexander Petrov,customer50@example.com,Stara Zagora,Small Business
+CUST_00051,Victor Dimitrov,customer51@example.com,Sofia,Small Business
+CUST_00052,Victor Smith,customer52@example.com,Sofia,Small Business
+CUST_00053,Olivia Martin,customer53@example.com,Sofia,Small Business
+CUST_00054,Olivia Jackson,customer54@example.com,Varna,Corporate
+CUST_00055,Laura White,customer55@example.com,Sofia,Small Business
+CUST_00056,Elena Martin,customer56@example.com,Ruse,Consumer
+CUST_00057,Nikol Moore,customer57@example.com,Burgas,Small Business
+CUST_00058,Ivan Anderson,customer58@example.com,Ruse,Consumer
+CUST_00059,John Petrov,,Plovdiv,Consumer
+CUST_00060,George Petrov,customer60@example.com,Stara Zagora,Consumer
+CUST_00061,Michael Jackson,customer61@example.com,Sofia,Corporate
+CUST_00062,EMMA MOORE,customer62@example.com,Plovdiv,Small Business
+CUST_00063,Mila Anderson,customer63@example.com,Sofia,Consumer
+CUST_00064,Maria Martin,customer64@example.com,Stara Zagora,Small Business
+CUST_00065,Nikol Thomas,customer65@example.com,Varna,Consumer
+CUST_00066,Nikol Anderson,customer66@example.com,Ruse,Small Business
+CUST_00067,Maria Anderson,customer67@example.com,Sofia,Corporate
+CUST_00068,Olivia Garcia,customer68@example.com,Stara Zagora,Small Business
+CUST_00069,Alexander Smith,customer69@example.com,Plovdiv,Small Business
+CUST_00070,Daniel Wilson,customer70@example.com,Plovdiv,Consumer
+CUST_00071,Julia Brown,customer71@example.com,Stara Zagora,Consumer
+CUST_00072,Elena Wilson,customer72@example.com,Plovdiv,Corporate
+CUST_00073,Julia Clark,customer73@example.com,Plovdiv,Small Business
+CUST_00074,John Brown,customer74@example.com,Varna,Consumer
+CUST_00075,Victor Ivanova,customer75@example.com,Sofia,Consumer
+CUST_00076,Mila Johnson,customer76@example.com,Sofia,Consumer
+CUST_00077,Stefan Johnson,customer77@example.com,Sofia,Consumer
+CUST_00078,Michael Jackson,customer78@example.com,Sofia,Consumer
+CUST_00079,Peter Anderson,customer79@example.com,Ruse,Consumer
+CUST_00080,Ivan Martin,customer80@example.com,Varna,Corporate
+CUST_00081,Julia Jackson,customer81@example.com,Sofia,Consumer
+CUST_00082,Michael Wilson,customer82@example.com,Plovdiv,Consumer
+CUST_00083,Michael Lee,customer83@example.com,Plovdiv,Consumer
+CUST_00084,Daniel Dimitrov,customer84@example.com,Varna,Consumer
+CUST_00085,Daniel Smith,customer85@example.com,Stara Zagora,Corporate
+CUST_00086,Peter Ivanova,customer86@example.com,Stara Zagora,Consumer
+CUST_00087,Olivia White,customer87@example.com,Plovdiv,Corporate
+CUST_00088,Emma Moore,customer88@example.com,Sofia,Corporate
+CUST_00089,James Dimitrov,customer89@example.com,Plovdiv,Consumer
+CUST_00090,Stefan Taylor,customer90@example.com,Varna,Small Business
+CUST_00091,Stefan Dimitrov,customer91@example.com,Plovdiv,VIP
+CUST_00092,Laura Jackson,customer92@example.com,Varna,Consumer
+CUST_00093,Laura Wilson,customer93@example.com,Varna,Consumer
+CUST_00094,Anna Miller,customer94@example.com,Sofia,Corporate
+CUST_00095,George Garcia,customer95@example.com,Sofia,Corporate
+CUST_00096,Emma Thomas,customer96@example.com,Sofia,Consumer
+CUST_00097,Alexander Miller,customer97@example.com,Sofia,Small Business
+CUST_00098,Julia Ivanova,customer98@example.com,Sofia,Consumer
+CUST_00099,Daniel Petrov,customer99@example.com,Burgas,Corporate
+CUST_00100,Daniel Walker,customer100@example.com,Plovdiv,Consumer
+CUST_00101,Sofia Lewis,customer101@example.com,Sofia,Consumer
+CUST_00102,Laura Jackson,customer102@example.com,Varna,Small Business
+CUST_00103,Laura Johnson,customer103@example.com,Burgas,VIP
+CUST_00104,Olivia Walker,customer104@example.com,Sofia,Corporate
+CUST_00105,Elena Martin,customer105@example.com,Ruse,Consumer
+CUST_00106,Elena White,customer106@example.com,Stara Zagora,Consumer
+CUST_00107,Olivia Wilson,,Varna,Corporate
+CUST_00108,James Johnson,customer108@example.com,Varna,Corporate
+CUST_00109,Maria Ivanova,customer109@example.com,Sofia,Consumer
+CUST_00110,Michael Lewis,customer110@example.com,Stara Zagora,Small Business
+CUST_00111,Peter Moore,customer111@example.com,Plovdiv,Consumer
+CUST_00112,James Brown,customer112@example.com,Stara Zagora,Consumer
+CUST_00113,James Garcia,customer113@example.com,Varna,Consumer
+CUST_00114,Victor Anderson,customer114@example.com,Sofia,Consumer
+CUST_00115,Ivan Dimitrov,customer115@example.com,Sofia,Consumer
+CUST_00116,Laura Clark,customer116@example.com,Burgas,Corporate
+CUST_00117,John Martin,,Varna,Consumer
+CUST_00118,Laura White,customer118@example.com,Sofia,Consumer
+CUST_00119,Emma Wilson,customer119@example.com,Burgas,Consumer
+CUST_00120,Daniel Thomas,customer120@example.com,Ruse,Consumer
+CUST_00121,Peter Anderson,customer121@example.com,Plovdiv,Consumer
+CUST_00122,Maria Thomas,,Plovdiv,Small Business
+CUST_00123,Alexander Ivanova,customer123@example.com,Sofia,Consumer
+CUST_00124,Olivia Wilson,customer124@example.com,Burgas,Small Business
+CUST_00125,Olivia Smith,customer125@example.com,Sofia,Corporate
+CUST_00126,Anna Moore,customer126@example.com,Ruse,Consumer
+CUST_00127,Anna Garcia,customer127@example.com,Sofia,Corporate
+CUST_00128,Emma Petrov,customer128@example.com,Varna,Corporate
+CUST_00129,Emma Petrov,customer129@example.com,Sofia,Corporate
+CUST_00130,Anna Anderson,customer130@example.com,Sofia,Small Business
+CUST_00131,Olivia Dimitrov,customer131@example.com,Burgas,Small Business
+CUST_00132,Elena Lewis,customer132@example.com,Plovdiv,Small Business
+CUST_00133,Julia Anderson,customer133@example.com,Plovdiv,Small Business
+CUST_00134,Michael Garcia,customer134@example.com,Stara Zagora,Consumer
+CUST_00135,Alexander Anderson,customer135@example.com,Stara Zagora,VIP
+CUST_00136,Elena Smith,customer136@example.com,Ruse,Small Business
+CUST_00137,Anna Walker,customer137@example.com,Sofia,Corporate
+CUST_00138,Michael Moore,customer138@example.com,Varna,Consumer
+CUST_00139,Laura Martin,customer139@example.com,Ruse,Consumer
+CUST_00140,Maria Ivanova,customer140@example.com,Sofia,Consumer
+CUST_00141,Elena Moore,customer141@example.com,Sofia,Consumer
+CUST_00142,Emma Moore,customer142@example.com,Ruse,Consumer
+CUST_00143,Michael Lewis,customer143@example.com,Plovdiv,Consumer
+CUST_00144,Anna Anderson,,Varna,Consumer
+CUST_00145,IVAN MOORE,customer145@example.com,Stara Zagora,Consumer
+CUST_00146,Victor Johnson,customer146@example.com,Varna,Consumer
+CUST_00147,Julia Garcia,customer147@example.com,Plovdiv,VIP
+CUST_00148,Ivan Taylor,customer148@example.com,Sofia,Consumer
+CUST_00149,Victor Wilson,customer149@example.com,Plovdiv,Consumer
+CUST_00150,Elena Smith,customer150@example.com,Sofia,Consumer
+CUST_00151,Sofia Lee,customer151@example.com,Burgas,Consumer
+CUST_00152,John Clark,customer152@example.com,Ruse,Consumer
+CUST_00153,Ivan Petrov,customer153@example.com,Sofia,Small Business
+CUST_00154,Daniel Anderson,customer154@example.com,Sofia,VIP
+CUST_00155,Daniel Petrov,customer155@example.com,Ruse,Consumer
+CUST_00156,Emma Jackson,customer156@example.com,Sofia,Small Business
+CUST_00157,Peter Johnson,customer157@example.com,Plovdiv,Consumer
+CUST_00158,George Jackson,customer158@example.com,Plovdiv,Consumer
+CUST_00159,James White,customer159@example.com,Burgas,Consumer
+CUST_00160,Stefan Martin,customer160@example.com,Sofia,Consumer
+CUST_00161,Daniel Petrov,customer161@example.com,Varna,Small Business
+CUST_00162,Alexander Lewis,customer162@example.com,Sofia,Small Business
+CUST_00163,Julia Brown,customer163@example.com,Varna,Small Business
+CUST_00164,George Smith,customer164@example.com,Sofia,Consumer
+CUST_00165,Peter Anderson,customer165@example.com,Plovdiv,Small Business
+CUST_00166,Ivan Miller,customer166@example.com,Plovdiv,Consumer
+CUST_00167,DANIEL LEE,customer167@example.com,Sofia,Consumer
+CUST_00168,Laura Lee,customer168@example.com,Sofia,Consumer
+CUST_00169,Julia Garcia,customer169@example.com,Sofia,Small Business
+CUST_00170,George Walker,customer170@example.com,Sofia,VIP
+CUST_00171,Alexander Johnson,customer171@example.com,Sofia,Consumer
+CUST_00172,Alexander Taylor,customer172@example.com,Stara Zagora,Small Business
+CUST_00173,Stefan Johnson,customer173@example.com,Plovdiv,Corporate
+CUST_00174,Julia Lewis,customer174@example.com,Ruse,Corporate
+CUST_00175,Anna Dimitrov,customer175@example.com,Stara Zagora,Consumer
+CUST_00176,Ivan Smith,customer176@example.com,Sofia,Small Business
+CUST_00177,Elena Wilson,customer177@example.com,Varna,Small Business
+CUST_00178,Julia Walker,customer178@example.com,Ruse,Corporate
+CUST_00179,Anna Clark,customer179@example.com,Varna,Consumer
+CUST_00180,Maria White,customer180@example.com,Plovdiv,Corporate
+CUST_00181,Victor Clark,customer181@example.com,Plovdiv,Consumer
+CUST_00182,George Clark,customer182@example.com,Sofia,Corporate
+CUST_00183,Peter Taylor,,Plovdiv,Consumer
+CUST_00184,Laura Garcia,customer184@example.com,Stara Zagora,Consumer
+CUST_00185,John Martin,customer185@example.com,Stara Zagora,Consumer
+CUST_00186,Daniel Jackson,customer186@example.com,Sofia,Consumer
+CUST_00187,Michael Miller,customer187@example.com,Burgas,Consumer
+CUST_00188,MILA IVANOVA,customer188@example.com,Sofia,Consumer
+CUST_00189,James White,customer189@example.com,Stara Zagora,Consumer
+CUST_00190,Sofia Johnson,customer190@example.com,Sofia,Consumer
+CUST_00191,John Lewis,customer191@example.com,Stara Zagora,Corporate
+CUST_00192,Stefan Brown,customer192@example.com,Ruse,Corporate
+CUST_00193,John Petrov,customer193@example.com,Sofia,Small Business
+CUST_00194,Maria Lee,,Sofia,Consumer
+CUST_00195,Mila Dimitrov,customer195@example.com,Ruse,Consumer
+CUST_00196,James Dimitrov,customer196@example.com,Sofia,Corporate
+CUST_00197,Sofia Anderson,customer197@example.com,Plovdiv,Consumer
+CUST_00198,James Clark,customer198@example.com,Stara Zagora,Consumer
+CUST_00199,John Dimitrov,customer199@example.com,Varna,Corporate
+CUST_00200,Elena Garcia,customer200@example.com,Plovdiv,VIP
+CUST_00201,Julia Martin,customer201@example.com,Plovdiv,Consumer
+CUST_00202,Daniel Walker,customer202@example.com,Sofia,Small Business
+CUST_00203,Laura Taylor,customer203@example.com,Stara Zagora,Consumer
+CUST_00204,Michael Petrov,customer204@example.com,Sofia,Corporate
+CUST_00205,Stefan Smith,customer205@example.com,Sofia,Consumer
+CUST_00206,Anna Brown,customer206@example.com,Sofia,Consumer
+CUST_00207,Elena Petrov,customer207@example.com,Stara Zagora,Small Business
+CUST_00208,John Jackson,customer208@example.com,Sofia,Consumer
+CUST_00209,Julia Petrov,customer209@example.com,Ruse,Small Business
+CUST_00210,Elena Taylor,customer210@example.com,Burgas,Consumer
+CUST_00211,Stefan Jackson,customer211@example.com,Ruse,Corporate
+CUST_00212,Olivia Anderson,customer212@example.com,Stara Zagora,Corporate
+CUST_00213,Michael Dimitrov,customer213@example.com,Ruse,Consumer
+CUST_00214,Mila Lee,customer214@example.com,Stara Zagora,Corporate
+CUST_00215,John White,customer215@example.com,Sofia,Consumer
+CUST_00216,Maria White,customer216@example.com,Burgas,Consumer
+CUST_00217,Victor Petrov,customer217@example.com,Varna,Consumer
+CUST_00218,Michael Petrov,customer218@example.com,Varna,Corporate
+CUST_00219,Nikol Lewis,customer219@example.com,Stara Zagora,Corporate
+CUST_00220,Maria Miller,customer220@example.com,Stara Zagora,Corporate
+CUST_00221,Julia Garcia,customer221@example.com,Burgas,Corporate
+CUST_00222,Peter Moore,customer222@example.com,Plovdiv,VIP
+CUST_00223,Ivan Jackson,customer223@example.com,Plovdiv,Consumer
+CUST_00224,Daniel Walker,customer224@example.com,Plovdiv,Corporate
+CUST_00225,IVAN JOHNSON,customer225@example.com,Sofia,Small Business
+CUST_00226,Julia Lewis,customer226@example.com,Plovdiv,Consumer
+CUST_00227,Laura Smith,,Sofia,Small Business
+CUST_00228,Nikol Anderson,customer228@example.com,Sofia,Consumer
+CUST_00229,Peter Thomas,customer229@example.com,Burgas,Consumer
+CUST_00230,Victor Petrov,customer230@example.com,Plovdiv,Consumer
+CUST_00231,James Petrov,customer231@example.com,Stara Zagora,Consumer
+CUST_00232,James Wilson,customer232@example.com,Varna,Consumer
+CUST_00233,John Walker,customer233@example.com,Sofia,Corporate
+CUST_00234,Anna Anderson,customer234@example.com,Sofia,Small Business
+CUST_00235,ANNA LEWIS,customer235@example.com,Sofia,Consumer
+CUST_00236,James Lee,customer236@example.com,Stara Zagora,Consumer
+CUST_00237,Michael Moore,customer237@example.com,Sofia,Consumer
+CUST_00238,Alexander Martin,customer238@example.com,Plovdiv,Consumer
+CUST_00239,Victor Smith,customer239@example.com,Stara Zagora,Corporate
+CUST_00240,Emma Petrov,customer240@example.com,Stara Zagora,Consumer
+CUST_00241,Elena Lee,customer241@example.com,Sofia,Small Business
+CUST_00242,Elena Martin,customer242@example.com,Sofia,Corporate
+CUST_00243,Laura Brown,customer243@example.com,Sofia,Small Business
+CUST_00244,Daniel Taylor,customer244@example.com,Sofia,Corporate
+CUST_00245,Olivia Thomas,customer245@example.com,Sofia,Consumer
+CUST_00246,Stefan Clark,customer246@example.com,Varna,Corporate
+CUST_00247,Olivia Thomas,customer247@example.com,Stara Zagora,Small Business
+CUST_00248,Elena Wilson,customer248@example.com,Plovdiv,Corporate
+CUST_00249,Peter Miller,customer249@example.com,Varna,Small Business
+CUST_00250,Stefan Wilson,customer250@example.com,Sofia,Corporate
+CUST_00251,Peter Jackson,customer251@example.com,Ruse,VIP
+CUST_00252,Julia Clark,customer252@example.com,Varna,Consumer
+CUST_00253,Elena Moore,customer253@example.com,Ruse,Corporate
+CUST_00254,Ivan Brown,customer254@example.com,Stara Zagora,Small Business
+CUST_00255,Elena Brown,customer255@example.com,Sofia,Consumer
+CUST_00256,Julia White,customer256@example.com,Sofia,Corporate
+CUST_00257,Victor Lee,customer257@example.com,Sofia,Consumer
+CUST_00258,Julia Petrov,customer258@example.com,Plovdiv,Small Business
+CUST_00259,Mila Ivanova,customer259@example.com,Stara Zagora,Consumer
+CUST_00260,Laura Anderson,customer260@example.com,Sofia,Consumer
+CUST_00261,Sofia Petrov,customer261@example.com,Burgas,Corporate
+CUST_00262,Anna Lee,customer262@example.com,Varna,Consumer
+CUST_00263,Daniel Garcia,customer263@example.com,Sofia,Consumer
+CUST_00264,STEFAN PETROV,customer264@example.com,Sofia,Consumer
+CUST_00265,Stefan Lewis,customer265@example.com,Varna,Consumer
+CUST_00266,Nikol Dimitrov,customer266@example.com,Varna,Corporate
+CUST_00267,Anna Johnson,customer267@example.com,Plovdiv,Corporate
+CUST_00268,Nikol Dimitrov,customer268@example.com,Sofia,Consumer
+CUST_00269,Laura Petrov,customer269@example.com,Burgas,Small Business
+CUST_00270,Ivan Smith,customer270@example.com,Sofia,Consumer
+CUST_00271,James Ivanova,customer271@example.com,Stara Zagora,Small Business
+CUST_00272,Anna Dimitrov,customer272@example.com,Sofia,Consumer
+CUST_00273,Victor Ivanova,customer273@example.com,Sofia,Consumer
+CUST_00274,Michael Anderson,customer274@example.com,Plovdiv,Consumer
+CUST_00275,Ivan Jackson,customer275@example.com,Plovdiv,Small Business
+CUST_00276,Victor Miller,customer276@example.com,Plovdiv,Consumer
+CUST_00277,Victor Garcia,customer277@example.com,Plovdiv,Consumer
+CUST_00278,Julia Taylor,customer278@example.com,Stara Zagora,Corporate
+CUST_00279,James Clark,customer279@example.com,Plovdiv,Small Business
+CUST_00280,Olivia Clark,customer280@example.com,Plovdiv,Consumer
+CUST_00281,Ivan Smith,customer281@example.com,Plovdiv,Corporate
+CUST_00282,Laura Dimitrov,customer282@example.com,Sofia,Corporate
+CUST_00283,Mila Brown,customer283@example.com,Varna,Consumer
+CUST_00284,George Brown,customer284@example.com,Sofia,Small Business
+CUST_00285,Alexander Anderson,customer285@example.com,Varna,Consumer
+CUST_00286,Stefan Wilson,customer286@example.com,Sofia,Small Business
+CUST_00287,Elena Smith,,Stara Zagora,Consumer
+CUST_00288,John Miller,customer288@example.com,Plovdiv,Small Business
+CUST_00289,Stefan Taylor,customer289@example.com,Stara Zagora,Consumer
+CUST_00290,Mila Petrov,customer290@example.com,Plovdiv,Consumer
+CUST_00291,Maria Lee,customer291@example.com,Sofia,Corporate
+CUST_00292,Peter Ivanova,customer292@example.com,Ruse,Consumer
+CUST_00293,Michael Lewis,customer293@example.com,Varna,Corporate
+CUST_00294,Emma Ivanova,customer294@example.com,Burgas,VIP
+CUST_00295,Victor Lee,customer295@example.com,Plovdiv,Corporate
+CUST_00296,Victor Lewis,customer296@example.com,Varna,Consumer
+CUST_00297,GEORGE WALKER,customer297@example.com,Ruse,Corporate
+CUST_00298,Daniel Lee,customer298@example.com,Varna,Consumer
+CUST_00299,Nikol Martin,customer299@example.com,Sofia,Consumer
+CUST_00300,ALEXANDER THOMAS,customer300@example.com,Varna,Corporate
+CUST_00301,Alexander Martin,customer301@example.com,Varna,Small Business
+CUST_00302,James Petrov,customer302@example.com,Stara Zagora,Consumer
+CUST_00303,Victor Taylor,customer303@example.com,Sofia,Consumer
+CUST_00304,Daniel Taylor,customer304@example.com,Plovdiv,Corporate
+CUST_00305,Julia Clark,customer305@example.com,Ruse,Small Business
+CUST_00306,Victor Moore,customer306@example.com,Plovdiv,Consumer
+CUST_00307,Olivia Miller,customer307@example.com,Burgas,Corporate
+CUST_00308,Emma Thomas,customer308@example.com,Plovdiv,Consumer
+CUST_00309,George Johnson,customer309@example.com,Sofia,Consumer
+CUST_00310,Maria Petrov,customer310@example.com,Burgas,Small Business
+CUST_00311,Michael Moore,customer311@example.com,Sofia,VIP
+CUST_00312,Anna Wilson,customer312@example.com,Sofia,Consumer
+CUST_00313,Alexander Brown,customer313@example.com,Varna,Consumer
+CUST_00314,Daniel Miller,customer314@example.com,Burgas,Consumer
+CUST_00315,Ivan Miller,customer315@example.com,Stara Zagora,Corporate
+CUST_00316,James Garcia,customer316@example.com,Sofia,Consumer
+CUST_00317,Michael Miller,customer317@example.com,Sofia,Consumer
+CUST_00318,Anna Jackson,,Stara Zagora,VIP
+CUST_00319,George Johnson,customer319@example.com,Sofia,Consumer
+CUST_00320,Olivia Lewis,customer320@example.com,Sofia,Small Business
+CUST_00321,Emma Lewis,customer321@example.com,Sofia,Consumer
+CUST_00322,Mila Moore,customer322@example.com,Plovdiv,Corporate
+CUST_00323,Olivia Garcia,customer323@example.com,Stara Zagora,Consumer
+CUST_00324,Laura Taylor,customer324@example.com,Burgas,Consumer
+CUST_00325,Julia Lee,customer325@example.com,Burgas,Consumer
+CUST_00326,Laura Jackson,customer326@example.com,Sofia,Small Business
+CUST_00327,George Lee,customer327@example.com,Sofia,Corporate
+CUST_00328,Nikol Taylor,customer328@example.com,Plovdiv,Consumer
+CUST_00329,Olivia Thomas,customer329@example.com,Sofia,Consumer
+CUST_00330,Maria Johnson,customer330@example.com,Sofia,Corporate
+CUST_00331,Anna White,customer331@example.com,Sofia,Consumer
+CUST_00332,John Brown,customer332@example.com,Sofia,Consumer
+CUST_00333,Nikol Jackson,customer333@example.com,Varna,Small Business
+CUST_00334,Ivan Clark,customer334@example.com,Burgas,Consumer
+CUST_00335,Stefan Petrov,customer335@example.com,Sofia,Consumer
+CUST_00336,Julia Thomas,customer336@example.com,Plovdiv,Consumer
+CUST_00337,Alexander Ivanova,customer337@example.com,Burgas,Consumer
+CUST_00338,Alexander White,customer338@example.com,Burgas,Consumer
+CUST_00339,Nikol Ivanova,customer339@example.com,Ruse,Small Business
+CUST_00340,Ivan Lewis,customer340@example.com,Plovdiv,Small Business
+CUST_00341,James Petrov,customer341@example.com,Ruse,Consumer
+CUST_00342,Julia Walker,customer342@example.com,Sofia,Corporate
+CUST_00343,Anna Lee,customer343@example.com,Sofia,Consumer
+CUST_00344,Michael Anderson,customer344@example.com,Sofia,Corporate
+CUST_00345,Michael Martin,customer345@example.com,Plovdiv,Consumer
+CUST_00346,Julia Martin,customer346@example.com,Plovdiv,Corporate
+CUST_00347,Stefan Lewis,customer347@example.com,Sofia,Consumer
+CUST_00348,Maria Johnson,customer348@example.com,Burgas,Consumer
+CUST_00349,James Anderson,customer349@example.com,Sofia,Consumer
+CUST_00350,Maria Ivanova,customer350@example.com,Sofia,Consumer
+CUST_00351,Ivan Thomas,customer351@example.com,Sofia,Consumer
+CUST_00352,Anna Dimitrov,customer352@example.com,Plovdiv,Small Business
+CUST_00353,Peter Anderson,customer353@example.com,Sofia,Corporate
+CUST_00354,John Anderson,customer354@example.com,Sofia,Consumer
+CUST_00355,Laura Moore,customer355@example.com,Sofia,Corporate
+CUST_00356,Emma Taylor,customer356@example.com,Burgas,Corporate
+CUST_00357,James Martin,customer357@example.com,Stara Zagora,Corporate
+CUST_00358,Stefan Martin,customer358@example.com,Plovdiv,Small Business
+CUST_00359,Ivan Moore,customer359@example.com,Varna,Small Business
+CUST_00360,George Anderson,,Ruse,Consumer
+CUST_00361,Peter Lewis,customer361@example.com,Stara Zagora,Small Business
+CUST_00362,Victor Petrov,customer362@example.com,Varna,Corporate
+CUST_00363,Olivia Petrov,customer363@example.com,Stara Zagora,Consumer
+CUST_00364,James Ivanova,customer364@example.com,Stara Zagora,Consumer
+CUST_00365,Laura Jackson,customer365@example.com,Burgas,Consumer
+CUST_00366,James Wilson,customer366@example.com,Plovdiv,Corporate
+CUST_00367,Stefan Martin,customer367@example.com,Sofia,Consumer
+CUST_00368,GEORGE JACKSON,customer368@example.com,Sofia,Small Business
+CUST_00369,James Garcia,customer369@example.com,Plovdiv,Corporate
+CUST_00370,James Clark,customer370@example.com,Plovdiv,VIP
+CUST_00371,Victor Martin,customer371@example.com,Plovdiv,Consumer
+CUST_00372,Alexander Johnson,customer372@example.com,Varna,Corporate
+CUST_00373,Olivia Miller,customer373@example.com,Varna,Corporate
+CUST_00374,Ivan Garcia,customer374@example.com,Ruse,Consumer
+CUST_00375,Daniel Dimitrov,customer375@example.com,Sofia,Corporate
+CUST_00376,Julia Petrov,customer376@example.com,Sofia,Consumer
+CUST_00377,Maria Lewis,customer377@example.com,Burgas,Small Business
+CUST_00378,Nikol Wilson,customer378@example.com,Ruse,Consumer
+CUST_00379,James Miller,customer379@example.com,Stara Zagora,Consumer
+CUST_00380,Peter White,customer380@example.com,Ruse,Consumer
+CUST_00381,Anna Anderson,customer381@example.com,Stara Zagora,Consumer
+CUST_00382,Stefan Lewis,customer382@example.com,Sofia,Consumer
+CUST_00383,Sofia Martin,customer383@example.com,Plovdiv,Small Business
+CUST_00384,Alexander Moore,customer384@example.com,Sofia,Consumer
+CUST_00385,Peter Miller,customer385@example.com,Varna,Consumer
+CUST_00386,Emma Walker,customer386@example.com,Stara Zagora,Small Business
+CUST_00387,John White,customer387@example.com,Sofia,Small Business
+CUST_00388,Victor Walker,customer388@example.com,Varna,Consumer
+CUST_00389,Michael Petrov,,Sofia,Corporate
+CUST_00390,Elena Clark,customer390@example.com,Sofia,Consumer
+CUST_00391,Mila Thomas,customer391@example.com,Sofia,Corporate
+CUST_00392,Peter Petrov,customer392@example.com,Sofia,Consumer
+CUST_00393,Laura Anderson,customer393@example.com,Stara Zagora,Small Business
+CUST_00394,John Jackson,customer394@example.com,Plovdiv,VIP
+CUST_00395,Ivan Smith,customer395@example.com,Ruse,Corporate
+CUST_00396,Maria Moore,customer396@example.com,Burgas,Small Business
+CUST_00397,James Lee,customer397@example.com,Sofia,Small Business
+CUST_00398,Michael Johnson,customer398@example.com,Sofia,Consumer
+CUST_00399,Julia Moore,customer399@example.com,Ruse,Small Business
+CUST_00400,DANIEL WILSON,customer400@example.com,Sofia,Corporate
+CUST_00401,John Garcia,customer401@example.com,Stara Zagora,VIP
+CUST_00402,Ivan Lewis,customer402@example.com,Sofia,Consumer
+CUST_00403,James Martin,customer403@example.com,Varna,Consumer
+CUST_00404,Ivan Petrov,customer404@example.com,Ruse,Small Business
+CUST_00405,Sofia Walker,customer405@example.com,Sofia,Consumer
+CUST_00406,John Clark,customer406@example.com,Sofia,Consumer
+CUST_00407,Emma Johnson,customer407@example.com,Stara Zagora,Consumer
+CUST_00408,Olivia Lee,customer408@example.com,Sofia,Small Business
+CUST_00409,John Petrov,customer409@example.com,Plovdiv,Consumer
+CUST_00410,Emma Walker,customer410@example.com,Plovdiv,Consumer
+CUST_00411,John Jackson,customer411@example.com,Sofia,Consumer
+CUST_00412,Peter Jackson,customer412@example.com,Burgas,Corporate
+CUST_00413,Alexander Ivanova,customer413@example.com,Burgas,Small Business
+CUST_00414,Emma Clark,customer414@example.com,Sofia,Consumer
+CUST_00415,Mila Smith,customer415@example.com,Ruse,Consumer
+CUST_00416,George Brown,customer416@example.com,Sofia,Small Business
+CUST_00417,Laura Petrov,customer417@example.com,Sofia,Consumer
+CUST_00418,Mila Martin,customer418@example.com,Varna,Small Business
+CUST_00419,Victor Dimitrov,customer419@example.com,Stara Zagora,Consumer
+CUST_00420,John Lewis,customer420@example.com,Sofia,Corporate
+CUST_00421,Elena Jackson,customer421@example.com,Sofia,Consumer
+CUST_00422,Stefan Smith,customer422@example.com,Plovdiv,Small Business
+CUST_00423,John Smith,customer423@example.com,Ruse,Consumer
+CUST_00424,Anna Ivanova,customer424@example.com,Sofia,VIP
+CUST_00425,Victor Thomas,customer425@example.com,Plovdiv,VIP
+CUST_00426,Julia Lee,customer426@example.com,Burgas,Small Business
+CUST_00427,Julia Brown,customer427@example.com,Sofia,Consumer
+CUST_00428,Elena Lee,customer428@example.com,Sofia,Consumer
+CUST_00429,George Ivanova,customer429@example.com,Sofia,Corporate
+CUST_00430,Emma Lee,customer430@example.com,Plovdiv,Small Business
+CUST_00431,Julia Lewis,,Plovdiv,Consumer
+CUST_00432,Peter Martin,customer432@example.com,Ruse,Consumer
+CUST_00433,Victor Jackson,customer433@example.com,Varna,Consumer
+CUST_00434,Victor Lee,customer434@example.com,Burgas,Corporate
+CUST_00435,Michael Smith,customer435@example.com,Stara Zagora,Small Business
+CUST_00436,Laura Brown,customer436@example.com,Plovdiv,Small Business
+CUST_00437,Peter Petrov,customer437@example.com,Plovdiv,Small Business
+CUST_00438,Emma Taylor,customer438@example.com,Stara Zagora,Consumer
+CUST_00439,Ivan White,customer439@example.com,Sofia,Consumer
+CUST_00440,Ivan Thomas,customer440@example.com,Burgas,Consumer
+CUST_00441,Maria Clark,customer441@example.com,Burgas,Corporate
+CUST_00442,Michael Dimitrov,customer442@example.com,Sofia,Consumer
+CUST_00443,Victor White,customer443@example.com,Plovdiv,Consumer
+CUST_00444,Maria Dimitrov,customer444@example.com,Sofia,Consumer
+CUST_00445,John Johnson,,Sofia,Consumer
+CUST_00446,Maria White,customer446@example.com,Plovdiv,Small Business
+CUST_00447,Ivan Walker,customer447@example.com,Sofia,Consumer
+CUST_00448,James Thomas,customer448@example.com,Burgas,Consumer
+CUST_00449,Ivan Ivanova,customer449@example.com,Stara Zagora,Corporate
+CUST_00450,Maria Thomas,customer450@example.com,Ruse,Consumer
+CUST_00451,John Smith,customer451@example.com,Sofia,Consumer
+CUST_00452,George Clark,customer452@example.com,Sofia,Consumer
+CUST_00453,Laura White,customer453@example.com,Sofia,Corporate
+CUST_00454,Michael Dimitrov,customer454@example.com,Sofia,Consumer
+CUST_00455,Sofia Ivanova,customer455@example.com,Stara Zagora,Corporate
+CUST_00456,Olivia Dimitrov,customer456@example.com,Plovdiv,Corporate
+CUST_00457,Sofia Walker,customer457@example.com,Sofia,Small Business
+CUST_00458,Nikol Moore,customer458@example.com,Ruse,Consumer
+CUST_00459,Ivan Martin,customer459@example.com,Plovdiv,Small Business
+CUST_00460,Elena Thomas,customer460@example.com,Sofia,Consumer
+CUST_00461,Mila Anderson,customer461@example.com,Sofia,Consumer
+CUST_00462,Michael Petrov,customer462@example.com,Varna,Consumer
+CUST_00463,George Lewis,customer463@example.com,Burgas,Consumer
+CUST_00464,Ivan Garcia,customer464@example.com,Sofia,Consumer
+CUST_00465,Michael Anderson,customer465@example.com,Stara Zagora,Consumer
+CUST_00466,Ivan Jackson,customer466@example.com,Ruse,Consumer
+CUST_00467,Elena Thomas,customer467@example.com,Ruse,Consumer
+CUST_00468,Michael Lewis,customer468@example.com,Sofia,Small Business
+CUST_00469,Anna Petrov,customer469@example.com,Sofia,Corporate
+CUST_00470,Laura Taylor,customer470@example.com,Ruse,Consumer
+CUST_00471,Emma Wilson,customer471@example.com,Sofia,Small Business
+CUST_00472,Stefan Moore,customer472@example.com,Varna,Consumer
+CUST_00473,Peter Petrov,customer473@example.com,Burgas,Consumer
+CUST_00474,Julia Petrov,customer474@example.com,Sofia,Consumer
+CUST_00475,Stefan Johnson,customer475@example.com,Burgas,Consumer
+CUST_00476,Maria Garcia,customer476@example.com,Stara Zagora,Consumer
+CUST_00477,Alexander Wilson,customer477@example.com,Burgas,Consumer
+CUST_00478,Olivia Thomas,customer478@example.com,Plovdiv,Consumer
+CUST_00479,Michael Thomas,customer479@example.com,Ruse,Consumer
+CUST_00480,Julia Wilson,customer480@example.com,Plovdiv,Consumer
+CUST_00481,Anna Wilson,customer481@example.com,Burgas,Consumer
+CUST_00482,Victor Brown,customer482@example.com,Ruse,Consumer
+CUST_00483,Stefan Anderson,customer483@example.com,Burgas,Consumer
+CUST_00484,Alexander Garcia,customer484@example.com,Sofia,Consumer
+CUST_00485,Stefan Smith,customer485@example.com,Sofia,Consumer
+CUST_00486,Elena Wilson,customer486@example.com,Sofia,Consumer
+CUST_00487,Laura Moore,customer487@example.com,Plovdiv,Consumer
+CUST_00488,Peter Brown,customer488@example.com,Plovdiv,Corporate
+CUST_00489,Maria Anderson,customer489@example.com,Varna,Consumer
+CUST_00490,Sofia Anderson,customer490@example.com,Plovdiv,Consumer
+CUST_00491,Nikol White,customer491@example.com,Burgas,Consumer
+CUST_00492,Ivan Thomas,customer492@example.com,Stara Zagora,VIP
+CUST_00493,Nikol Jackson,customer493@example.com,Sofia,Small Business
+CUST_00494,Alexander Garcia,customer494@example.com,Burgas,Small Business
+CUST_00495,George Martin,customer495@example.com,Varna,VIP
+CUST_00496,Daniel Taylor,customer496@example.com,Plovdiv,Consumer
+CUST_00497,Anna Wilson,customer497@example.com,Sofia,VIP
+CUST_00498,Ivan Thomas,customer498@example.com,Burgas,Consumer
+CUST_00499,Ivan Miller,customer499@example.com,Stara Zagora,Small Business
+CUST_00500,Julia Taylor,customer500@example.com,Burgas,Consumer
+CUST_00501,Victor White,customer501@example.com,Stara Zagora,Consumer
+CUST_00502,Nikol Clark,customer502@example.com,Stara Zagora,Corporate
+CUST_00503,Peter Lewis,customer503@example.com,Sofia,Consumer
+CUST_00504,Mila Taylor,customer504@example.com,Varna,VIP
+CUST_00505,James Taylor,customer505@example.com,Plovdiv,Consumer
+CUST_00506,Elena Martin,customer506@example.com,Stara Zagora,Small Business
+CUST_00507,George Garcia,customer507@example.com,Sofia,VIP
+CUST_00508,Ivan Lee,customer508@example.com,Plovdiv,Consumer
+CUST_00509,Sofia Moore,customer509@example.com,Ruse,Corporate
+CUST_00510,John Petrov,customer510@example.com,Sofia,Small Business
+CUST_00511,Maria Ivanova,customer511@example.com,Burgas,Small Business
+CUST_00512,MILA LEE,customer512@example.com,Plovdiv,Consumer
+CUST_00513,Victor Ivanova,customer513@example.com,Stara Zagora,Consumer
+CUST_00514,Maria Johnson,customer514@example.com,Stara Zagora,Small Business
+CUST_00515,Nikol Garcia,customer515@example.com,Sofia,Consumer
+CUST_00516,LAURA DIMITROV,customer516@example.com,Burgas,Consumer
+CUST_00517,James Garcia,customer517@example.com,Sofia,Consumer
+CUST_00518,Maria White,customer518@example.com,Varna,Corporate
+CUST_00519,Stefan Smith,customer519@example.com,Varna,Consumer
+CUST_00520,Michael Lee,customer520@example.com,Ruse,Small Business
+CUST_00521,James Clark,customer521@example.com,Sofia,VIP
+CUST_00522,Michael Miller,customer522@example.com,Sofia,Consumer
+CUST_00523,James Dimitrov,customer523@example.com,Burgas,Consumer
+CUST_00524,George Thomas,customer524@example.com,Varna,Small Business
+CUST_00525,Emma Petrov,customer525@example.com,Plovdiv,Consumer
+CUST_00526,Ivan Miller,customer526@example.com,Sofia,Small Business
+CUST_00527,Ivan Walker,customer527@example.com,Sofia,Small Business
+CUST_00528,Maria Walker,customer528@example.com,Ruse,Small Business
+CUST_00529,Michael Martin,customer529@example.com,Sofia,Consumer
+CUST_00530,Michael Garcia,customer530@example.com,Plovdiv,Small Business
+CUST_00531,Olivia Jackson,customer531@example.com,Stara Zagora,Small Business
+CUST_00532,Peter White,customer532@example.com,Sofia,Consumer
+CUST_00533,Olivia Miller,customer533@example.com,Burgas,Small Business
+CUST_00534,Stefan Thomas,customer534@example.com,Sofia,Corporate
+CUST_00535,Daniel Smith,customer535@example.com,Ruse,Small Business
+CUST_00536,Emma Brown,customer536@example.com,Burgas,Consumer
+CUST_00537,Olivia Taylor,customer537@example.com,Stara Zagora,Consumer
+CUST_00538,Laura Dimitrov,customer538@example.com,Sofia,Consumer
+CUST_00539,James Dimitrov,customer539@example.com,Plovdiv,Consumer
+CUST_00540,Michael Lee,customer540@example.com,Burgas,Consumer
+CUST_00541,Stefan Walker,customer541@example.com,Sofia,VIP
+CUST_00542,Julia Anderson,customer542@example.com,Sofia,Consumer
+CUST_00543,George Lee,customer543@example.com,Sofia,Corporate
+CUST_00544,Victor Walker,customer544@example.com,Stara Zagora,Consumer
+CUST_00545,Emma Petrov,customer545@example.com,Burgas,Consumer
+CUST_00546,Ivan Wilson,customer546@example.com,Varna,Consumer
+CUST_00547,Victor Miller,customer547@example.com,Burgas,Consumer
+CUST_00548,Daniel Ivanova,customer548@example.com,Plovdiv,Corporate
+CUST_00549,Victor Martin,customer549@example.com,Plovdiv,VIP
+CUST_00550,John Wilson,customer550@example.com,Plovdiv,Corporate
+CUST_00551,Laura Moore,customer551@example.com,Varna,Consumer
+CUST_00552,Stefan Dimitrov,customer552@example.com,Sofia,Corporate
+CUST_00553,Daniel Dimitrov,customer553@example.com,Stara Zagora,Consumer
+CUST_00554,George Lewis,customer554@example.com,Ruse,Corporate
+CUST_00555,Stefan Smith,customer555@example.com,Sofia,Consumer
+CUST_00556,Alexander Brown,customer556@example.com,Varna,Consumer
+CUST_00557,Anna Johnson,customer557@example.com,Sofia,Consumer
+CUST_00558,Anna Moore,customer558@example.com,Stara Zagora,Consumer
+CUST_00559,Julia Anderson,customer559@example.com,Stara Zagora,Consumer
+CUST_00560,James Moore,customer560@example.com,Stara Zagora,Corporate
+CUST_00561,John Ivanova,customer561@example.com,Sofia,Corporate
+CUST_00562,Elena Brown,customer562@example.com,Sofia,VIP
+CUST_00563,Victor Lee,customer563@example.com,Sofia,Consumer
+CUST_00564,Mila Thomas,customer564@example.com,Sofia,Small Business
+CUST_00565,Nikol Thomas,,Sofia,Consumer
+CUST_00566,Michael Jackson,customer566@example.com,Sofia,Consumer
+CUST_00567,Olivia Martin,customer567@example.com,Stara Zagora,Consumer
+CUST_00568,Alexander Ivanova,customer568@example.com,Sofia,Consumer
+CUST_00569,James Miller,customer569@example.com,Sofia,Small Business
+CUST_00570,James Taylor,customer570@example.com,Ruse,Consumer
+CUST_00571,Mila Garcia,customer571@example.com,Varna,Consumer
+CUST_00572,Stefan Lee,customer572@example.com,Burgas,Small Business
+CUST_00573,Daniel Moore,customer573@example.com,Varna,Consumer
+CUST_00574,Ivan Martin,customer574@example.com,Stara Zagora,Corporate
+CUST_00575,Emma Clark,customer575@example.com,Varna,Consumer
+CUST_00576,Sofia Taylor,customer576@example.com,Plovdiv,Corporate
+CUST_00577,Michael Lewis,customer577@example.com,Burgas,Small Business
+CUST_00578,Daniel Anderson,customer578@example.com,Plovdiv,Small Business
+CUST_00579,Peter Clark,customer579@example.com,Sofia,Small Business
+CUST_00580,Sofia Garcia,customer580@example.com,Plovdiv,Corporate
+CUST_00581,Nikol Moore,customer581@example.com,Sofia,Small Business
+CUST_00582,Victor Taylor,customer582@example.com,Burgas,Consumer
+CUST_00583,Ivan Petrov,customer583@example.com,Sofia,Consumer
+CUST_00584,John Miller,customer584@example.com,Sofia,Small Business
+CUST_00585,Julia Lewis,customer585@example.com,Sofia,Consumer
+CUST_00586,Alexander Thomas,customer586@example.com,Ruse,Consumer
+CUST_00587,Sofia Dimitrov,customer587@example.com,Sofia,Consumer
+CUST_00588,John Garcia,customer588@example.com,Burgas,Consumer
+CUST_00589,Daniel Dimitrov,customer589@example.com,Ruse,Consumer
+CUST_00590,Elena Smith,customer590@example.com,Sofia,Small Business
+CUST_00591,Alexander Lewis,customer591@example.com,Burgas,Corporate
+CUST_00592,Emma Wilson,customer592@example.com,Sofia,Corporate
+CUST_00593,Michael Garcia,customer593@example.com,Sofia,Consumer
+CUST_00594,Peter Anderson,customer594@example.com,Burgas,Consumer
+CUST_00595,Nikol Smith,customer595@example.com,Stara Zagora,Small Business
+CUST_00596,Michael Johnson,customer596@example.com,Sofia,Consumer
+CUST_00597,Anna White,customer597@example.com,Varna,Small Business
+CUST_00598,Ivan Thomas,customer598@example.com,Sofia,Consumer
+CUST_00599,James Walker,customer599@example.com,Varna,VIP
+CUST_00600,Victor Thomas,customer600@example.com,Varna,Consumer
+CUST_00601,Mila Moore,customer601@example.com,Varna,Corporate
+CUST_00602,Julia Martin,customer602@example.com,Varna,Small Business
+CUST_00603,Emma Lewis,customer603@example.com,Sofia,Consumer
+CUST_00604,Ivan White,customer604@example.com,Burgas,Small Business
+CUST_00605,Elena Walker,customer605@example.com,Varna,Consumer
+CUST_00606,Alexander Martin,customer606@example.com,Burgas,Corporate
+CUST_00607,Laura Clark,customer607@example.com,Sofia,Small Business
+CUST_00608,Maria Petrov,customer608@example.com,Plovdiv,Consumer
+CUST_00609,Ivan White,customer609@example.com,Plovdiv,Consumer
+CUST_00610,Victor Wilson,customer610@example.com,Sofia,Corporate
+CUST_00611,Alexander Anderson,customer611@example.com,Sofia,Consumer
+CUST_00612,Julia Jackson,customer612@example.com,Plovdiv,Corporate
+CUST_00613,Michael Walker,customer613@example.com,Burgas,Corporate
+CUST_00614,Peter Walker,customer614@example.com,Sofia,Small Business
+CUST_00615,Anna Johnson,customer615@example.com,Ruse,Consumer
+CUST_00616,Victor White,customer616@example.com,Varna,Small Business
+CUST_00617,Julia White,customer617@example.com,Burgas,Corporate
+CUST_00618,Alexander Garcia,customer618@example.com,Plovdiv,Consumer
+CUST_00619,John Petrov,customer619@example.com,Plovdiv,Consumer
+CUST_00620,Elena Smith,customer620@example.com,Varna,Consumer
+CUST_00621,Ivan Martin,,Stara Zagora,Consumer
+CUST_00622,Julia Moore,customer622@example.com,Plovdiv,Small Business
+CUST_00623,Mila Walker,customer623@example.com,Plovdiv,Consumer
+CUST_00624,Mila Moore,customer624@example.com,Varna,Small Business
+CUST_00625,Daniel Walker,customer625@example.com,Burgas,Consumer
+CUST_00626,George Wilson,customer626@example.com,Sofia,Consumer
+CUST_00627,Maria Martin,customer627@example.com,Plovdiv,Consumer
+CUST_00628,Alexander Ivanova,customer628@example.com,Plovdiv,Corporate
+CUST_00629,George Anderson,customer629@example.com,Stara Zagora,Small Business
+CUST_00630,Ivan Lee,customer630@example.com,Plovdiv,Consumer
+CUST_00631,Elena Lewis,customer631@example.com,Plovdiv,Corporate
+CUST_00632,Michael Lee,customer632@example.com,Stara Zagora,Consumer
+CUST_00633,George Smith,customer633@example.com,Plovdiv,Consumer
+CUST_00634,Maria Miller,customer634@example.com,Sofia,Consumer
+CUST_00635,Julia Smith,customer635@example.com,Sofia,VIP
+CUST_00636,Sofia Petrov,customer636@example.com,Sofia,Small Business
+CUST_00637,Stefan Jackson,customer637@example.com,Sofia,Small Business
+CUST_00638,Olivia White,customer638@example.com,Plovdiv,Consumer
+CUST_00639,Emma Martin,customer639@example.com,Burgas,Consumer
+CUST_00640,John Clark,customer640@example.com,Burgas,Small Business
+CUST_00641,James White,customer641@example.com,Sofia,Consumer
+CUST_00642,Sofia Lee,customer642@example.com,Varna,Corporate
+CUST_00643,Sofia Smith,customer643@example.com,Sofia,Corporate
+CUST_00644,Stefan Brown,customer644@example.com,Stara Zagora,Consumer
+CUST_00645,Peter Thomas,customer645@example.com,Sofia,Small Business
+CUST_00646,George Clark,customer646@example.com,Varna,VIP
+CUST_00647,Michael Smith,customer647@example.com,Sofia,Consumer
+CUST_00648,Julia Taylor,customer648@example.com,Varna,Small Business
+CUST_00649,Elena Jackson,customer649@example.com,Plovdiv,Corporate
+CUST_00650,IVAN SMITH,customer650@example.com,Burgas,Consumer
+CUST_00651,Olivia Wilson,customer651@example.com,Sofia,Corporate
+CUST_00652,Emma Clark,customer652@example.com,Stara Zagora,Consumer
+CUST_00653,Alexander Jackson,customer653@example.com,Plovdiv,Small Business
+CUST_00654,Elena Brown,customer654@example.com,Burgas,Corporate
+CUST_00655,Michael Clark,customer655@example.com,Ruse,Small Business
+CUST_00656,Ivan Garcia,customer656@example.com,Stara Zagora,Consumer
+CUST_00657,Olivia Clark,customer657@example.com,Sofia,Small Business
+CUST_00658,Stefan Johnson,customer658@example.com,Sofia,Consumer
+CUST_00659,JAMES ANDERSON,customer659@example.com,Sofia,Consumer
+CUST_00660,Michael Miller,customer660@example.com,Sofia,Consumer
+CUST_00661,Peter Johnson,customer661@example.com,Varna,Small Business
+CUST_00662,Ivan Clark,customer662@example.com,Stara Zagora,Consumer
+CUST_00663,Mila Dimitrov,customer663@example.com,Stara Zagora,Consumer
+CUST_00664,Emma Ivanova,customer664@example.com,Plovdiv,Corporate
+CUST_00665,Emma Garcia,customer665@example.com,Varna,Consumer
+CUST_00666,Michael White,customer666@example.com,Ruse,Consumer
+CUST_00667,Michael Lee,customer667@example.com,Stara Zagora,Consumer
+CUST_00668,IVAN WALKER,customer668@example.com,Sofia,Consumer
+CUST_00669,Alexander Johnson,customer669@example.com,Plovdiv,Small Business
+CUST_00670,Olivia Wilson,customer670@example.com,Ruse,Consumer
+CUST_00671,Ivan Petrov,customer671@example.com,Sofia,Consumer
+CUST_00672,Peter Anderson,customer672@example.com,Plovdiv,VIP
+CUST_00673,Anna Walker,,Stara Zagora,Corporate
+CUST_00674,Mila White,customer674@example.com,Stara Zagora,Small Business
+CUST_00675,James Anderson,customer675@example.com,Stara Zagora,Corporate
+CUST_00676,Maria Miller,customer676@example.com,Burgas,Corporate
+CUST_00677,Laura Lewis,customer677@example.com,Sofia,Consumer
+CUST_00678,George Moore,customer678@example.com,Sofia,Small Business
+CUST_00679,Daniel Petrov,customer679@example.com,Varna,Small Business
+CUST_00680,Peter Miller,customer680@example.com,Varna,Consumer
+CUST_00681,Maria Ivanova,customer681@example.com,Plovdiv,Consumer
+CUST_00682,Sofia Brown,customer682@example.com,Varna,Consumer
+CUST_00683,Nikol Smith,customer683@example.com,Plovdiv,Small Business
+CUST_00684,Daniel Moore,customer684@example.com,Burgas,Corporate
+CUST_00685,Julia Thomas,customer685@example.com,Sofia,Corporate
+CUST_00686,Mila Garcia,customer686@example.com,Sofia,Consumer
+CUST_00687,Michael Wilson,customer687@example.com,Sofia,Consumer
+CUST_00688,Mila Walker,customer688@example.com,Sofia,Consumer
+CUST_00689,Julia Martin,customer689@example.com,Ruse,Consumer
+CUST_00690,Ivan Taylor,customer690@example.com,Plovdiv,Corporate
+CUST_00691,Julia Johnson,customer691@example.com,Sofia,Corporate
+CUST_00692,Daniel Clark,customer692@example.com,Burgas,Corporate
+CUST_00693,Sofia Brown,customer693@example.com,Varna,Corporate
+CUST_00694,Nikol Garcia,customer694@example.com,Sofia,VIP
+CUST_00695,Mila Lewis,customer695@example.com,Sofia,Consumer
+CUST_00696,Daniel Taylor,customer696@example.com,Sofia,Consumer
+CUST_00697,Julia White,customer697@example.com,Varna,Consumer
+CUST_00698,George Anderson,customer698@example.com,Sofia,Consumer
+CUST_00699,Alexander Jackson,customer699@example.com,Sofia,Consumer
+CUST_00700,John Johnson,customer700@example.com,Sofia,Consumer
+CUST_00701,Mila Brown,customer701@example.com,Varna,VIP
+CUST_00702,Elena Garcia,customer702@example.com,Sofia,Consumer
+CUST_00703,Anna Dimitrov,customer703@example.com,Ruse,VIP
+CUST_00704,Daniel Clark,customer704@example.com,Sofia,Corporate
+CUST_00705,John Johnson,customer705@example.com,Varna,Small Business
+CUST_00706,Maria Anderson,customer706@example.com,Plovdiv,Small Business
+CUST_00707,Elena Martin,,Plovdiv,Consumer
+CUST_00708,Nikol Martin,customer708@example.com,Sofia,Small Business
+CUST_00709,Alexander Wilson,customer709@example.com,Ruse,Consumer
+CUST_00710,Mila Moore,customer710@example.com,Stara Zagora,Corporate
+CUST_00711,Stefan Walker,customer711@example.com,Sofia,Consumer
+CUST_00712,Nikol Jackson,customer712@example.com,Sofia,Consumer
+CUST_00713,Elena Lee,customer713@example.com,Stara Zagora,Small Business
+CUST_00714,Emma Lewis,customer714@example.com,Varna,Small Business
+CUST_00715,Elena Martin,customer715@example.com,Sofia,Consumer
+CUST_00716,Laura Dimitrov,customer716@example.com,Sofia,Small Business
+CUST_00717,Anna Anderson,customer717@example.com,Varna,Consumer
+CUST_00718,Daniel Petrov,customer718@example.com,Burgas,Small Business
+CUST_00719,Michael Jackson,customer719@example.com,Varna,Consumer
+CUST_00720,Daniel Walker,customer720@example.com,Stara Zagora,Consumer
+CUST_00721,Olivia Taylor,customer721@example.com,Plovdiv,Consumer
+CUST_00722,Stefan Wilson,customer722@example.com,Sofia,Consumer
+CUST_00723,Peter Smith,customer723@example.com,Plovdiv,Consumer
+CUST_00724,Stefan Walker,,Sofia,Consumer
+CUST_00725,James Petrov,customer725@example.com,Sofia,Consumer
+CUST_00726,Elena Smith,customer726@example.com,Sofia,Consumer
+CUST_00727,Maria Brown,customer727@example.com,Sofia,Consumer
+CUST_00728,Nikol Ivanova,customer728@example.com,Burgas,Consumer
+CUST_00729,Julia Moore,customer729@example.com,Sofia,Small Business
+CUST_00730,Elena Taylor,customer730@example.com,Plovdiv,Corporate
+CUST_00731,Olivia Garcia,customer731@example.com,Varna,Consumer
+CUST_00732,John Ivanova,customer732@example.com,Varna,Corporate
+CUST_00733,Mila Petrov,customer733@example.com,Burgas,Consumer
+CUST_00734,Alexander Miller,customer734@example.com,Ruse,Consumer
+CUST_00735,Olivia Ivanova,customer735@example.com,Burgas,Small Business
+CUST_00736,Mila Jackson,customer736@example.com,Sofia,Corporate
+CUST_00737,Michael Brown,customer737@example.com,Plovdiv,Corporate
+CUST_00738,Julia Garcia,customer738@example.com,Varna,Consumer
+CUST_00739,Laura Miller,customer739@example.com,Sofia,Corporate
+CUST_00740,George Wilson,customer740@example.com,Sofia,Consumer
+CUST_00741,Anna Smith,customer741@example.com,Sofia,Consumer
+CUST_00742,Elena Petrov,customer742@example.com,Plovdiv,Consumer
+CUST_00743,Michael Clark,customer743@example.com,Plovdiv,VIP
+CUST_00744,Anna Smith,customer744@example.com,Sofia,Consumer
+CUST_00745,Peter Taylor,customer745@example.com,Ruse,Corporate
+CUST_00746,Elena Moore,customer746@example.com,Stara Zagora,Small Business
+CUST_00747,John Garcia,customer747@example.com,Sofia,Small Business
+CUST_00748,Michael Wilson,customer748@example.com,Stara Zagora,Small Business
+CUST_00749,Nikol Martin,customer749@example.com,Sofia,Corporate
+CUST_00750,Laura Lee,customer750@example.com,Stara Zagora,Consumer
+CUST_00751,Ivan Johnson,customer751@example.com,Stara Zagora,Consumer
+CUST_00752,George Garcia,customer752@example.com,Sofia,Small Business
+CUST_00753,Nikol Brown,customer753@example.com,Burgas,Consumer
+CUST_00754,Stefan Moore,customer754@example.com,Stara Zagora,Consumer
+CUST_00755,Mila Jackson,customer755@example.com,Stara Zagora,Consumer
+CUST_00756,Daniel Brown,customer756@example.com,Stara Zagora,Consumer
+CUST_00757,James Garcia,customer757@example.com,Varna,Consumer
+CUST_00758,George Lewis,customer758@example.com,Sofia,Consumer
+CUST_00759,Laura Smith,customer759@example.com,Ruse,Corporate
+CUST_00760,Laura Moore,customer760@example.com,Varna,Consumer
+CUST_00761,Mila White,customer761@example.com,Varna,VIP
+CUST_00762,Anna Dimitrov,customer762@example.com,Plovdiv,VIP
+CUST_00763,Alexander Smith,customer763@example.com,Varna,Consumer
+CUST_00764,Daniel Petrov,customer764@example.com,Sofia,Small Business
+CUST_00765,John Lewis,customer765@example.com,Burgas,Small Business
+CUST_00766,Maria Smith,customer766@example.com,Sofia,Small Business
+CUST_00767,Stefan Dimitrov,customer767@example.com,Burgas,Consumer
+CUST_00768,Victor Smith,customer768@example.com,Ruse,Consumer
+CUST_00769,Anna Petrov,customer769@example.com,Plovdiv,Consumer
+CUST_00770,James Thomas,customer770@example.com,Plovdiv,Small Business
+CUST_00771,Laura Brown,customer771@example.com,Sofia,VIP
+CUST_00772,Maria Anderson,customer772@example.com,Stara Zagora,Small Business
+CUST_00773,George Anderson,customer773@example.com,Burgas,Small Business
+CUST_00774,Emma Lee,customer774@example.com,Sofia,VIP
+CUST_00775,Laura Smith,customer775@example.com,Sofia,Small Business
+CUST_00776,Elena Clark,customer776@example.com,Sofia,Consumer
+CUST_00777,Ivan Thomas,customer777@example.com,Plovdiv,Corporate
+CUST_00778,Laura Dimitrov,,Stara Zagora,Consumer
+CUST_00779,Mila Martin,customer779@example.com,Burgas,Consumer
+CUST_00780,Julia Clark,customer780@example.com,Sofia,Consumer
+CUST_00781,Elena Johnson,customer781@example.com,Ruse,Corporate
+CUST_00782,George Lewis,customer782@example.com,Sofia,Consumer
+CUST_00783,Nikol Moore,customer783@example.com,Ruse,Consumer
+CUST_00784,Julia Thomas,customer784@example.com,Sofia,Consumer
+CUST_00785,Stefan Walker,customer785@example.com,Varna,Consumer
+CUST_00786,Maria Miller,customer786@example.com,Stara Zagora,Consumer
+CUST_00787,James Lee,customer787@example.com,Sofia,Small Business
+CUST_00788,PETER GARCIA,customer788@example.com,Burgas,Corporate
+CUST_00789,Ivan Martin,customer789@example.com,Stara Zagora,Consumer
+CUST_00790,Peter Thomas,customer790@example.com,Sofia,Consumer
+CUST_00791,Elena Brown,customer791@example.com,Sofia,Consumer
+CUST_00792,Ivan Wilson,customer792@example.com,Varna,Consumer
+CUST_00793,Alexander Garcia,customer793@example.com,Sofia,Small Business
+CUST_00794,Victor Ivanova,customer794@example.com,Sofia,Small Business
+CUST_00795,Mila Smith,customer795@example.com,Plovdiv,Small Business
+CUST_00796,James Garcia,customer796@example.com,Burgas,Consumer
+CUST_00797,Sofia Smith,customer797@example.com,Sofia,Small Business
+CUST_00798,James Dimitrov,customer798@example.com,Sofia,Consumer
+CUST_00799,Emma White,customer799@example.com,Ruse,Consumer
+CUST_00800,Victor White,customer800@example.com,Plovdiv,Corporate
+CUST_00801,Daniel White,customer801@example.com,Ruse,Corporate
+CUST_00802,Victor Garcia,customer802@example.com,Plovdiv,Corporate
+CUST_00803,Peter Clark,customer803@example.com,Stara Zagora,Corporate
+CUST_00804,Peter Anderson,customer804@example.com,Varna,Small Business
+CUST_00805,George Petrov,customer805@example.com,Sofia,Corporate
+CUST_00806,Olivia Petrov,customer806@example.com,Stara Zagora,Consumer
+CUST_00807,Emma Jackson,customer807@example.com,Plovdiv,Consumer
+CUST_00808,Maria Dimitrov,customer808@example.com,Sofia,Consumer
+CUST_00809,Olivia Taylor,customer809@example.com,Sofia,Consumer
+CUST_00810,Peter Walker,customer810@example.com,Burgas,Consumer
+CUST_00811,Elena Smith,customer811@example.com,Sofia,Consumer
+CUST_00812,Stefan Smith,customer812@example.com,Sofia,Small Business
+CUST_00813,Nikol Walker,customer813@example.com,Sofia,Corporate
+CUST_00814,Nikol Anderson,customer814@example.com,Plovdiv,Small Business
+CUST_00815,Sofia Petrov,customer815@example.com,Plovdiv,Consumer
+CUST_00816,Nikol Clark,customer816@example.com,Plovdiv,Small Business
+CUST_00817,Maria Clark,,Sofia,Consumer
+CUST_00818,Michael Taylor,customer818@example.com,Sofia,Consumer
+CUST_00819,Anna Thomas,customer819@example.com,Varna,Consumer
+CUST_00820,Anna Johnson,customer820@example.com,Sofia,Consumer
+CUST_00821,James Ivanova,customer821@example.com,Varna,Consumer
+CUST_00822,Michael Anderson,customer822@example.com,Sofia,Corporate
+CUST_00823,Peter Johnson,customer823@example.com,Sofia,Corporate
+CUST_00824,Daniel Jackson,customer824@example.com,Sofia,Small Business
+CUST_00825,Julia Lee,customer825@example.com,Plovdiv,Consumer
+CUST_00826,Anna Smith,customer826@example.com,Plovdiv,Corporate
+CUST_00827,Maria Anderson,customer827@example.com,Ruse,Small Business
+CUST_00828,Anna Brown,customer828@example.com,Sofia,Consumer
+CUST_00829,Victor Clark,customer829@example.com,Plovdiv,Small Business
+CUST_00830,Victor Johnson,customer830@example.com,Varna,Consumer
+CUST_00831,Alexander Thomas,customer831@example.com,Sofia,Consumer
+CUST_00832,Anna Anderson,customer832@example.com,Plovdiv,Consumer
+CUST_00833,Ivan Miller,customer833@example.com,Sofia,Consumer
+CUST_00834,Olivia Jackson,customer834@example.com,Plovdiv,Consumer
+CUST_00835,Ivan White,customer835@example.com,Sofia,Consumer
+CUST_00836,Olivia Anderson,customer836@example.com,Burgas,Consumer
+CUST_00837,Elena Martin,customer837@example.com,Stara Zagora,VIP
+CUST_00838,James Walker,customer838@example.com,Sofia,Consumer
+CUST_00839,Peter Wilson,customer839@example.com,Varna,Consumer
+CUST_00840,Stefan Taylor,customer840@example.com,Burgas,Consumer
+CUST_00841,Stefan Smith,customer841@example.com,Sofia,Corporate
+CUST_00842,John Martin,customer842@example.com,Burgas,Small Business
+CUST_00843,Sofia Taylor,customer843@example.com,Varna,Corporate
+CUST_00844,Michael Wilson,customer844@example.com,Stara Zagora,Consumer
+CUST_00845,Stefan Ivanova,customer845@example.com,Stara Zagora,Consumer
+CUST_00846,Olivia Clark,customer846@example.com,Sofia,Small Business
+CUST_00847,Emma Miller,customer847@example.com,Plovdiv,Consumer
+CUST_00848,Anna Jackson,customer848@example.com,Varna,Corporate
+CUST_00849,Laura Petrov,customer849@example.com,Sofia,Corporate
+CUST_00850,Sofia Walker,customer850@example.com,Sofia,Consumer
+CUST_00851,Elena Dimitrov,customer851@example.com,Stara Zagora,VIP
+CUST_00852,Emma Dimitrov,customer852@example.com,Sofia,Small Business
+CUST_00853,Stefan Clark,customer853@example.com,Plovdiv,Consumer
+CUST_00854,Julia Lewis,customer854@example.com,Ruse,Consumer
+CUST_00855,George Brown,customer855@example.com,Sofia,Consumer
+CUST_00856,Daniel Moore,customer856@example.com,Plovdiv,Corporate
+CUST_00857,Mila White,customer857@example.com,Stara Zagora,Consumer
+CUST_00858,Alexander Clark,customer858@example.com,Plovdiv,Consumer
+CUST_00859,Alexander Miller,customer859@example.com,Sofia,Small Business
+CUST_00860,Michael Taylor,customer860@example.com,Sofia,Consumer
+CUST_00861,Maria White,customer861@example.com,Stara Zagora,Consumer
+CUST_00862,Emma White,customer862@example.com,Sofia,Small Business
+CUST_00863,Ivan Martin,customer863@example.com,Plovdiv,Consumer
+CUST_00864,Stefan Anderson,customer864@example.com,Sofia,Consumer
+CUST_00865,Michael Petrov,customer865@example.com,Plovdiv,Consumer
+CUST_00866,Olivia Lewis,customer866@example.com,Stara Zagora,Consumer
+CUST_00867,Emma Clark,customer867@example.com,Plovdiv,Consumer
+CUST_00868,Mila Martin,customer868@example.com,Stara Zagora,Corporate
+CUST_00869,Ivan Ivanova,,Sofia,VIP
+CUST_00870,John Brown,customer870@example.com,Plovdiv,Consumer
+CUST_00871,Michael White,customer871@example.com,Ruse,VIP
+CUST_00872,Laura Smith,customer872@example.com,Plovdiv,Small Business
+CUST_00873,George Walker,customer873@example.com,Sofia,Small Business
+CUST_00874,Julia Miller,customer874@example.com,Ruse,Small Business
+CUST_00875,Victor White,customer875@example.com,Plovdiv,Small Business
+CUST_00876,Stefan Clark,customer876@example.com,Plovdiv,Corporate
+CUST_00877,Alexander Miller,customer877@example.com,Stara Zagora,Consumer
+CUST_00878,Alexander Garcia,customer878@example.com,Sofia,Consumer
+CUST_00879,Daniel Thomas,customer879@example.com,Sofia,Consumer
+CUST_00880,Nikol Anderson,customer880@example.com,Sofia,Consumer
+CUST_00881,SOFIA WILSON,customer881@example.com,Plovdiv,Small Business
+CUST_00882,John Thomas,customer882@example.com,Sofia,Consumer
+CUST_00883,Nikol Lewis,customer883@example.com,Burgas,Consumer
+CUST_00884,Ivan Moore,customer884@example.com,Sofia,Consumer
+CUST_00885,Maria Dimitrov,customer885@example.com,Varna,Consumer
+CUST_00886,Daniel Miller,customer886@example.com,Sofia,Small Business
+CUST_00887,Sofia Miller,customer887@example.com,Sofia,Small Business
+CUST_00888,Olivia Petrov,customer888@example.com,Sofia,Consumer
+CUST_00889,Daniel Dimitrov,customer889@example.com,Burgas,Consumer
+CUST_00890,DANIEL JACKSON,customer890@example.com,Plovdiv,Consumer
+CUST_00891,John Garcia,customer891@example.com,Sofia,Consumer
+CUST_00892,John Walker,customer892@example.com,Ruse,Small Business
+CUST_00893,James Brown,customer893@example.com,Varna,Small Business
+CUST_00894,Anna Ivanova,customer894@example.com,Sofia,Consumer
+CUST_00895,Laura Martin,customer895@example.com,Stara Zagora,Consumer
+CUST_00896,Nikol Clark,customer896@example.com,Sofia,VIP
+CUST_00897,Daniel Johnson,customer897@example.com,Sofia,Corporate
+CUST_00898,Laura Brown,customer898@example.com,Plovdiv,Consumer
+CUST_00899,Julia Dimitrov,customer899@example.com,Sofia,Consumer
+CUST_00900,Laura Taylor,customer900@example.com,Sofia,Consumer
+CUST_00901,Maria Moore,customer901@example.com,Burgas,Corporate
+CUST_00902,Laura Johnson,customer902@example.com,Sofia,Consumer
+CUST_00903,Peter Smith,,Ruse,Consumer
+CUST_00904,John Moore,customer904@example.com,Stara Zagora,VIP
+CUST_00905,Maria Walker,customer905@example.com,Varna,Small Business
+CUST_00906,George Jackson,customer906@example.com,Burgas,Consumer
+CUST_00907,Emma Moore,customer907@example.com,Burgas,Consumer
+CUST_00908,Mila Petrov,customer908@example.com,Stara Zagora,Consumer
+CUST_00909,George Johnson,customer909@example.com,Sofia,Small Business
+CUST_00910,Peter Johnson,customer910@example.com,Sofia,Consumer
+CUST_00911,Daniel Martin,customer911@example.com,Plovdiv,Corporate
+CUST_00912,Daniel Clark,customer912@example.com,Plovdiv,Corporate
+CUST_00913,Olivia Lewis,customer913@example.com,Sofia,Consumer
+CUST_00914,Peter Walker,customer914@example.com,Varna,Small Business
+CUST_00915,Alexander Walker,customer915@example.com,Sofia,Consumer
+CUST_00916,Sofia Walker,customer916@example.com,Stara Zagora,Consumer
+CUST_00917,Nikol Ivanova,customer917@example.com,Sofia,Small Business
+CUST_00918,Michael Petrov,customer918@example.com,Sofia,Consumer
+CUST_00919,Stefan Garcia,customer919@example.com,Sofia,Consumer
+CUST_00920,George Anderson,customer920@example.com,Sofia,Consumer
+CUST_00921,Michael Ivanova,customer921@example.com,Sofia,Consumer
+CUST_00922,Victor Lee,customer922@example.com,Sofia,Consumer
+CUST_00923,James Thomas,customer923@example.com,Sofia,Small Business
+CUST_00924,Michael Taylor,customer924@example.com,Sofia,Corporate
+CUST_00925,Ivan Dimitrov,customer925@example.com,Sofia,Small Business
+CUST_00926,Maria Johnson,customer926@example.com,Plovdiv,Corporate
+CUST_00927,Laura Dimitrov,customer927@example.com,Sofia,Consumer
+CUST_00928,Peter Clark,customer928@example.com,Sofia,Corporate
+CUST_00929,Sofia Anderson,customer929@example.com,Sofia,Consumer
+CUST_00930,Ivan White,customer930@example.com,Sofia,Consumer
+CUST_00931,James Johnson,customer931@example.com,Sofia,Corporate
+CUST_00932,Victor Miller,customer932@example.com,Burgas,Consumer
+CUST_00933,Victor Wilson,customer933@example.com,Stara Zagora,Consumer
+CUST_00934,Peter Martin,customer934@example.com,Stara Zagora,Consumer
+CUST_00935,John Martin,customer935@example.com,Plovdiv,Consumer
+CUST_00936,John Brown,customer936@example.com,Plovdiv,Consumer
+CUST_00937,Alexander Lewis,customer937@example.com,Sofia,Consumer
+CUST_00938,Michael Petrov,customer938@example.com,Burgas,Corporate
+CUST_00939,George Clark,customer939@example.com,Burgas,Consumer
+CUST_00940,James Petrov,customer940@example.com,Ruse,Consumer
+CUST_00941,Sofia Johnson,,Stara Zagora,Consumer
+CUST_00942,Anna Lee,customer942@example.com,Plovdiv,Corporate
+CUST_00943,Alexander Dimitrov,customer943@example.com,Burgas,Consumer
+CUST_00944,Emma Wilson,customer944@example.com,Ruse,Consumer
+CUST_00945,Maria Wilson,customer945@example.com,Sofia,Consumer
+CUST_00946,Anna Brown,customer946@example.com,Stara Zagora,Small Business
+CUST_00947,Mila White,customer947@example.com,Sofia,Corporate
+CUST_00948,Peter Clark,customer948@example.com,Stara Zagora,Small Business
+CUST_00949,Nikol Clark,customer949@example.com,Burgas,Corporate
+CUST_00950,James Garcia,customer950@example.com,Sofia,Consumer
+CUST_00951,Ivan Taylor,customer951@example.com,Varna,Consumer
+CUST_00952,James Brown,customer952@example.com,Sofia,Consumer
+CUST_00953,Daniel Brown,customer953@example.com,Burgas,Consumer
+CUST_00954,Elena Dimitrov,customer954@example.com,Burgas,Consumer
+CUST_00955,John Lewis,customer955@example.com,Varna,Consumer
+CUST_00956,Maria Clark,customer956@example.com,Ruse,Consumer
+CUST_00957,John Martin,customer957@example.com,Sofia,Small Business
+CUST_00958,Daniel Taylor,customer958@example.com,Sofia,Consumer
+CUST_00959,Elena Moore,customer959@example.com,Plovdiv,Small Business
+CUST_00960,Laura Taylor,customer960@example.com,Sofia,Small Business
+CUST_00961,Sofia Taylor,customer961@example.com,Plovdiv,Consumer
+CUST_00962,Victor Wilson,customer962@example.com,Sofia,Consumer
+CUST_00963,Sofia Petrov,customer963@example.com,Plovdiv,Small Business
+CUST_00964,Sofia Petrov,customer964@example.com,Plovdiv,Small Business
+CUST_00965,Anna Walker,customer965@example.com,Ruse,Consumer
+CUST_00966,Maria Moore,customer966@example.com,Sofia,Consumer
+CUST_00967,Victor Walker,customer967@example.com,Stara Zagora,Small Business
+CUST_00968,Peter Dimitrov,customer968@example.com,Plovdiv,Small Business
+CUST_00969,Sofia Anderson,customer969@example.com,Sofia,Consumer
+CUST_00970,Julia Brown,,Plovdiv,Consumer
+CUST_00971,Anna Johnson,customer971@example.com,Plovdiv,Corporate
+CUST_00972,Mila Smith,customer972@example.com,Sofia,Consumer
+CUST_00973,Sofia Petrov,customer973@example.com,Plovdiv,Corporate
+CUST_00974,Anna Lewis,customer974@example.com,Sofia,Consumer
+CUST_00975,John Garcia,customer975@example.com,Sofia,Consumer
+CUST_00976,Stefan Thomas,customer976@example.com,Varna,Consumer
+CUST_00977,Maria Moore,,Plovdiv,Consumer
+CUST_00978,Julia Wilson,customer978@example.com,Ruse,Corporate
+CUST_00979,Ivan Taylor,customer979@example.com,Sofia,Consumer
+CUST_00980,Emma Dimitrov,customer980@example.com,Stara Zagora,VIP
+CUST_00981,Victor Walker,customer981@example.com,Burgas,Consumer
+CUST_00982,Peter Lee,customer982@example.com,Stara Zagora,Corporate
+CUST_00983,Victor White,,Ruse,Corporate
+CUST_00984,Sofia Moore,customer984@example.com,Sofia,Small Business
+CUST_00985,Victor Dimitrov,customer985@example.com,Plovdiv,Consumer
+CUST_00986,Victor Lewis,customer986@example.com,Sofia,Small Business
+CUST_00987,Emma Garcia,customer987@example.com,Ruse,Consumer
+CUST_00988,Nikol Ivanova,customer988@example.com,Varna,Corporate
+CUST_00989,Stefan Garcia,customer989@example.com,Sofia,Consumer
+CUST_00990,Maria Martin,customer990@example.com,Stara Zagora,Consumer
+CUST_00991,Emma Thomas,customer991@example.com,Sofia,Consumer
+CUST_00992,Maria Martin,customer992@example.com,Varna,Small Business
+CUST_00993,Alexander Martin,customer993@example.com,Burgas,VIP
+CUST_00994,Victor Brown,customer994@example.com,Sofia,Consumer
+CUST_00995,George Lewis,customer995@example.com,Varna,Small Business
+CUST_00996,Ivan Wilson,customer996@example.com,Ruse,Corporate
+CUST_00997,Elena Thomas,customer997@example.com,Sofia,Consumer
+CUST_00998,Olivia Smith,customer998@example.com,Plovdiv,Consumer
+CUST_00999,Nikol Walker,customer999@example.com,Sofia,Small Business
+CUST_01000,Elena Johnson,customer1000@example.com,Varna,Small Business
+CUST_01001,Mila Ivanova,customer1001@example.com,Sofia,Consumer
+CUST_01002,Sofia Moore,customer1002@example.com,Stara Zagora,Corporate
+CUST_01003,Olivia Petrov,customer1003@example.com,Stara Zagora,Consumer
+CUST_01004,Michael Dimitrov,customer1004@example.com,Sofia,Corporate
+CUST_01005,Olivia Thomas,customer1005@example.com,Sofia,Corporate
+CUST_01006,Laura Miller,customer1006@example.com,Varna,Corporate
+CUST_01007,Anna Lewis,customer1007@example.com,Burgas,Consumer
+CUST_01008,Alexander Garcia,customer1008@example.com,Plovdiv,Consumer
+CUST_01009,Michael White,customer1009@example.com,Sofia,Consumer
+CUST_01010,James Moore,customer1010@example.com,Sofia,Consumer
+CUST_01011,Daniel Jackson,customer1011@example.com,Stara Zagora,Small Business
+CUST_01012,Emma Anderson,customer1012@example.com,Plovdiv,Consumer
+CUST_01013,Maria Moore,customer1013@example.com,Ruse,Consumer
+CUST_01014,Alexander Walker,customer1014@example.com,Plovdiv,Consumer
+CUST_01015,Ivan Garcia,customer1015@example.com,Stara Zagora,Consumer
+CUST_01016,Nikol Dimitrov,customer1016@example.com,Sofia,Consumer
+CUST_01017,Maria Jackson,customer1017@example.com,Sofia,Small Business
+CUST_01018,Julia Lee,customer1018@example.com,Stara Zagora,Corporate
+CUST_01019,Nikol Smith,customer1019@example.com,Stara Zagora,Consumer
+CUST_01020,Julia Wilson,customer1020@example.com,Sofia,Corporate
+CUST_01021,Elena Clark,customer1021@example.com,Sofia,Corporate
+CUST_01022,James White,customer1022@example.com,Plovdiv,Consumer
+CUST_01023,Elena Walker,customer1023@example.com,Plovdiv,Small Business
+CUST_01024,Laura Taylor,customer1024@example.com,Sofia,Consumer
+CUST_01025,Olivia Jackson,customer1025@example.com,Stara Zagora,Consumer
+CUST_01026,Anna Garcia,customer1026@example.com,Sofia,Consumer
+CUST_01027,Sofia Lewis,customer1027@example.com,Burgas,Consumer
+CUST_01028,James Miller,customer1028@example.com,Sofia,Corporate
+CUST_01029,James White,customer1029@example.com,Sofia,Corporate
+CUST_01030,Sofia Wilson,customer1030@example.com,Varna,Corporate
+CUST_01031,Mila Anderson,customer1031@example.com,Sofia,Small Business
+CUST_01032,Peter White,customer1032@example.com,Varna,Small Business
+CUST_01033,Nikol Taylor,customer1033@example.com,Sofia,VIP
+CUST_01034,James Lewis,customer1034@example.com,Stara Zagora,Consumer
+CUST_01035,Daniel Wilson,customer1035@example.com,Burgas,Consumer
+CUST_01036,Anna Thomas,customer1036@example.com,Ruse,Small Business
+CUST_01037,Michael Garcia,customer1037@example.com,Sofia,Consumer
+CUST_01038,Emma Wilson,customer1038@example.com,Sofia,Consumer
+CUST_01039,Laura Wilson,customer1039@example.com,Sofia,Consumer
+CUST_01040,Elena Petrov,customer1040@example.com,Plovdiv,Small Business
+CUST_01041,Victor Ivanova,customer1041@example.com,Sofia,Consumer
+CUST_01042,Daniel Jackson,customer1042@example.com,Sofia,Consumer
+CUST_01043,Peter Jackson,customer1043@example.com,Sofia,Consumer
+CUST_01044,James Jackson,customer1044@example.com,Sofia,Consumer
+CUST_01045,Daniel Smith,customer1045@example.com,Plovdiv,Corporate
+CUST_01046,Mila Garcia,customer1046@example.com,Sofia,Consumer
+CUST_01047,Victor Dimitrov,customer1047@example.com,Sofia,Small Business
+CUST_01048,Anna Martin,customer1048@example.com,Varna,Corporate
+CUST_01049,Stefan Clark,customer1049@example.com,Plovdiv,Consumer
+CUST_01050,Olivia Brown,customer1050@example.com,Sofia,Corporate
+CUST_01051,Stefan Jackson,customer1051@example.com,Plovdiv,Small Business
+CUST_01052,Anna Petrov,customer1052@example.com,Burgas,Small Business
+CUST_01053,MILA JOHNSON,customer1053@example.com,Sofia,Consumer
+CUST_01054,Olivia Petrov,customer1054@example.com,Varna,Consumer
+CUST_01055,Elena Johnson,customer1055@example.com,Stara Zagora,VIP
+CUST_01056,Elena Jackson,customer1056@example.com,Plovdiv,Corporate
+CUST_01057,Stefan Lewis,customer1057@example.com,Stara Zagora,Corporate
+CUST_01058,James Brown,customer1058@example.com,Burgas,Corporate
+CUST_01059,Julia Taylor,customer1059@example.com,Sofia,Consumer
+CUST_01060,Ivan White,customer1060@example.com,Plovdiv,Corporate
+CUST_01061,Olivia Walker,customer1061@example.com,Burgas,Consumer
+CUST_01062,Nikol Thomas,customer1062@example.com,Stara Zagora,Corporate
+CUST_01063,James Johnson,customer1063@example.com,Plovdiv,Consumer
+CUST_01064,Daniel Thomas,customer1064@example.com,Sofia,Consumer
+CUST_01065,Maria Garcia,customer1065@example.com,Varna,Corporate
+CUST_01066,James Walker,customer1066@example.com,Sofia,Corporate
+CUST_01067,Ivan Miller,customer1067@example.com,Burgas,Small Business
+CUST_01068,Michael Jackson,customer1068@example.com,Plovdiv,Consumer
+CUST_01069,Ivan Smith,customer1069@example.com,Burgas,Consumer
+CUST_01070,Ivan Wilson,customer1070@example.com,Ruse,VIP
+CUST_01071,James Clark,customer1071@example.com,Varna,Consumer
+CUST_01072,JULIA THOMAS,customer1072@example.com,Varna,Consumer
+CUST_01073,Sofia Wilson,customer1073@example.com,Burgas,Small Business
+CUST_01074,Anna Lewis,customer1074@example.com,Ruse,Consumer
+CUST_01075,Victor Clark,customer1075@example.com,Ruse,Small Business
+CUST_01076,Daniel Garcia,customer1076@example.com,Sofia,Consumer
+CUST_01077,Mila Taylor,customer1077@example.com,Varna,Corporate
+CUST_01078,James Moore,customer1078@example.com,Sofia,Corporate
+CUST_01079,Michael Thomas,customer1079@example.com,Ruse,Corporate
+CUST_01080,Victor Garcia,customer1080@example.com,Varna,Small Business
+CUST_01081,Victor Brown,,Plovdiv,Consumer
+CUST_01082,Michael Lewis,customer1082@example.com,Sofia,Small Business
+CUST_01083,Julia Lewis,customer1083@example.com,Sofia,Corporate
+CUST_01084,Daniel Lee,customer1084@example.com,Burgas,Small Business
+CUST_01085,Stefan Walker,customer1085@example.com,Sofia,Small Business
+CUST_01086,John White,customer1086@example.com,Sofia,Small Business
+CUST_01087,Julia Martin,customer1087@example.com,Stara Zagora,Small Business
+CUST_01088,George Martin,customer1088@example.com,Burgas,Small Business
+CUST_01089,Peter Moore,customer1089@example.com,Sofia,Consumer
+CUST_01090,Alexander Moore,customer1090@example.com,Sofia,Consumer
+CUST_01091,Emma Brown,customer1091@example.com,Stara Zagora,Small Business
+CUST_01092,Alexander Thomas,customer1092@example.com,Burgas,Consumer
+CUST_01093,Alexander Johnson,customer1093@example.com,Varna,Corporate
+CUST_01094,Daniel Johnson,customer1094@example.com,Sofia,Small Business
+CUST_01095,Laura Anderson,customer1095@example.com,Sofia,Consumer
+CUST_01096,Sofia Wilson,customer1096@example.com,Sofia,Corporate
+CUST_01097,Elena Brown,customer1097@example.com,Burgas,Small Business
+CUST_01098,Emma Lee,customer1098@example.com,Sofia,Corporate
+CUST_01099,Elena Clark,customer1099@example.com,Sofia,Consumer
+CUST_01100,Nikol Dimitrov,customer1100@example.com,Burgas,Corporate
+CUST_01101,Sofia Smith,customer1101@example.com,Stara Zagora,Consumer
+CUST_01102,John Garcia,customer1102@example.com,Burgas,Small Business
+CUST_01103,Laura Martin,customer1103@example.com,Plovdiv,Consumer
+CUST_01104,Peter Lee,customer1104@example.com,Plovdiv,Small Business
+CUST_01105,George Petrov,customer1105@example.com,Plovdiv,Small Business
+CUST_01106,Emma Martin,customer1106@example.com,Sofia,Small Business
+CUST_01107,Alexander Petrov,customer1107@example.com,Plovdiv,Consumer
+CUST_01108,Peter Miller,customer1108@example.com,Plovdiv,Corporate
+CUST_01109,Laura Walker,customer1109@example.com,Varna,Small Business
+CUST_01110,Elena Dimitrov,customer1110@example.com,Stara Zagora,Consumer
+CUST_01111,Stefan Dimitrov,customer1111@example.com,Stara Zagora,VIP
+CUST_01112,John Wilson,customer1112@example.com,Sofia,Small Business
+CUST_01113,Michael Thomas,customer1113@example.com,Plovdiv,VIP
+CUST_01114,Mila Lewis,customer1114@example.com,Sofia,VIP
+CUST_01115,Elena Walker,customer1115@example.com,Sofia,Corporate
+CUST_01116,Alexander Ivanova,customer1116@example.com,Sofia,Corporate
+CUST_01117,Stefan Petrov,customer1117@example.com,Sofia,Small Business
+CUST_01118,Nikol Martin,customer1118@example.com,Burgas,Consumer
+CUST_01119,George Johnson,customer1119@example.com,Plovdiv,Consumer
+CUST_01120,Laura Clark,,Stara Zagora,Corporate
+CUST_01121,George Jackson,customer1121@example.com,Sofia,Consumer
+CUST_01122,Laura Petrov,customer1122@example.com,Sofia,Corporate
+CUST_01123,James Lee,customer1123@example.com,Plovdiv,Consumer
+CUST_01124,Nikol Dimitrov,customer1124@example.com,Sofia,Consumer
+CUST_01125,Anna Wilson,customer1125@example.com,Sofia,Consumer
+CUST_01126,Ivan Anderson,customer1126@example.com,Stara Zagora,Consumer
+CUST_01127,George Taylor,customer1127@example.com,Sofia,Consumer
+CUST_01128,Elena Jackson,customer1128@example.com,Sofia,Consumer
+CUST_01129,Olivia Jackson,customer1129@example.com,Varna,Corporate
+CUST_01130,John Walker,customer1130@example.com,Plovdiv,Consumer
+CUST_01131,John Walker,customer1131@example.com,Varna,Consumer
+CUST_01132,John Taylor,customer1132@example.com,Sofia,Consumer
+CUST_01133,Peter Ivanova,customer1133@example.com,Ruse,Consumer
+CUST_01134,Emma White,customer1134@example.com,Sofia,Consumer
+CUST_01135,Peter Walker,customer1135@example.com,Plovdiv,Small Business
+CUST_01136,Daniel Garcia,customer1136@example.com,Burgas,Corporate
+CUST_01137,Elena Moore,customer1137@example.com,Ruse,Consumer
+CUST_01138,Anna Wilson,customer1138@example.com,Sofia,Small Business
+CUST_01139,George Ivanova,customer1139@example.com,Varna,Consumer
+CUST_01140,Sofia Jackson,customer1140@example.com,Sofia,Consumer
+CUST_01141,Olivia Miller,customer1141@example.com,Sofia,Corporate
+CUST_01142,Daniel Martin,customer1142@example.com,Sofia,Consumer
+CUST_01143,Emma Lee,customer1143@example.com,Burgas,Corporate
+CUST_01144,Stefan Lee,customer1144@example.com,Sofia,Consumer
+CUST_01145,Stefan Wilson,customer1145@example.com,Burgas,Consumer
+CUST_01146,Sofia Garcia,customer1146@example.com,Sofia,Consumer
+CUST_01147,George White,customer1147@example.com,Ruse,Consumer
+CUST_01148,James Lee,customer1148@example.com,Ruse,VIP
+CUST_01149,Anna Moore,customer1149@example.com,Sofia,Consumer
+CUST_01150,George Clark,customer1150@example.com,Sofia,Corporate
+CUST_01151,Elena Petrov,customer1151@example.com,Sofia,Corporate
+CUST_01152,Nikol Clark,customer1152@example.com,Ruse,Small Business
+CUST_01153,Stefan Ivanova,customer1153@example.com,Sofia,Consumer
+CUST_01154,Daniel Dimitrov,customer1154@example.com,Varna,Consumer
+CUST_01155,Daniel Taylor,customer1155@example.com,Plovdiv,Consumer
+CUST_01156,Elena Ivanova,customer1156@example.com,Burgas,Corporate
+CUST_01157,Ivan Ivanova,,Plovdiv,Consumer
+CUST_01158,George Smith,customer1158@example.com,Plovdiv,Corporate
+CUST_01159,Maria Wilson,customer1159@example.com,Stara Zagora,Small Business
+CUST_01160,Mila Martin,customer1160@example.com,Sofia,Consumer
+CUST_01161,Maria Smith,customer1161@example.com,Ruse,Small Business
+CUST_01162,Daniel Jackson,customer1162@example.com,Sofia,Consumer
+CUST_01163,James Lee,customer1163@example.com,Plovdiv,Corporate
+CUST_01164,Daniel Dimitrov,customer1164@example.com,Stara Zagora,Consumer
+CUST_01165,John Petrov,customer1165@example.com,Varna,VIP
+CUST_01166,Maria Clark,customer1166@example.com,Burgas,Corporate
+CUST_01167,Elena Lee,customer1167@example.com,Sofia,Corporate
+CUST_01168,Nikol Taylor,customer1168@example.com,Plovdiv,Consumer
+CUST_01169,Laura Lee,customer1169@example.com,Sofia,Corporate
+CUST_01170,John Ivanova,customer1170@example.com,Plovdiv,Consumer
+CUST_01171,Michael Miller,customer1171@example.com,Plovdiv,Corporate
+CUST_01172,IVAN WHITE,customer1172@example.com,Sofia,Consumer
+CUST_01173,Nikol Johnson,,Sofia,Consumer
+CUST_01174,Daniel Martin,customer1174@example.com,Sofia,Consumer
+CUST_01175,George Taylor,customer1175@example.com,Sofia,Consumer
+CUST_01176,Ivan Martin,customer1176@example.com,Sofia,Consumer
+CUST_01177,James Moore,customer1177@example.com,Ruse,Corporate
+CUST_01178,Daniel Miller,customer1178@example.com,Varna,Consumer
+CUST_01179,MICHAEL BROWN,customer1179@example.com,Sofia,Small Business
+CUST_01180,Alexander Brown,customer1180@example.com,Burgas,Consumer
+CUST_01181,Alexander Martin,customer1181@example.com,Ruse,Corporate
+CUST_01182,Julia Petrov,customer1182@example.com,Sofia,Corporate
+CUST_01183,Olivia Ivanova,customer1183@example.com,Sofia,Consumer
+CUST_01184,Daniel Dimitrov,customer1184@example.com,Sofia,Small Business
+CUST_01185,Anna Dimitrov,customer1185@example.com,Sofia,Corporate
+CUST_01186,John Lee,customer1186@example.com,Burgas,Corporate
+CUST_01187,Maria Miller,customer1187@example.com,Stara Zagora,Consumer
+CUST_01188,Emma Walker,customer1188@example.com,Sofia,Consumer
+CUST_01189,Mila Petrov,customer1189@example.com,Burgas,Corporate
+CUST_01190,Julia Jackson,customer1190@example.com,Sofia,Consumer
+CUST_01191,Anna Wilson,customer1191@example.com,Varna,Corporate
+CUST_01192,Stefan Miller,customer1192@example.com,Burgas,Consumer
+CUST_01193,Anna Clark,customer1193@example.com,Sofia,Corporate
+CUST_01194,Julia Walker,customer1194@example.com,Sofia,Consumer
+CUST_01195,Julia Clark,customer1195@example.com,Varna,Consumer
+CUST_01196,Laura Dimitrov,customer1196@example.com,Stara Zagora,VIP
+CUST_01197,Alexander Brown,customer1197@example.com,Sofia,Corporate
+CUST_01198,Laura Jackson,customer1198@example.com,Sofia,Corporate
+CUST_01199,Stefan Johnson,customer1199@example.com,Sofia,VIP
+CUST_01200,Elena White,customer1200@example.com,Varna,Consumer
