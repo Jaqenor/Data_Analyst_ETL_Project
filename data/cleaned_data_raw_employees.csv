@@ -1,0 +1,46 @@
+employee_id,employee_name,department,manager_id
+EMP_001,Michael Petrov,Online Sales,MGR_08
+EMP_002,James Lee,sales,MGR_08
+EMP_003,Olivia White,Sales,MGR_05
+EMP_004,George Taylor,Online Sales,MGR_04
+EMP_005,Peter Miller,Sales,MGR_06
+EMP_006,Ivan Jackson,marketing,MGR_01
+EMP_007,Maria Lee,Online Sales,MGR_07
+EMP_008,Laura Clark,Online Sales,MGR_03
+EMP_009,Ivan Taylor,Retail,MGR_01
+EMP_010,Emma Lee,Sales,MGR_02
+EMP_011,Anna Taylor,Enterprise Sales,MGR_02
+EMP_012,John Moore,Online Sales,MGR_01
+EMP_013,Victor Clark,Online Sales,MGR_06
+EMP_014,Elena Miller,Sales,MGR_01
+EMP_015,Nikol Miller,Marketing,MGR_07
+EMP_016,Anna Garcia,Sales,MGR_04
+EMP_017,Michael Taylor,sales,MGR_06
+EMP_018,Stefan Taylor,Enterprise Sales,MGR_03
+EMP_019,Sofia Jackson,Sales,MGR_02
+EMP_020,Olivia Wilson,Sales,MGR_02
+EMP_021,Laura Brown,Sales,MGR_06
+EMP_022,Mila Clark,Marketing,MGR_06
+EMP_023,Anna Garcia,Sales,MGR_03
+EMP_024,Elena Lewis,Marketing,MGR_03
+EMP_025,Maria Brown,Sales,MGR_08
+EMP_026,Daniel Anderson,Online Sales,MGR_07
+EMP_027,George Taylor,Sales,MGR_04
+EMP_028,James Lee,Enterprise Sales,MGR_02
+EMP_029,Maria Petrov,sales,MGR_03
+EMP_030,Maria Lewis,Sales,MGR_05
+EMP_031,Emma Taylor,Sales,MGR_05
+EMP_032,Olivia Anderson,Sales,MGR_02
+EMP_033,George Taylor,Sales,MGR_01
+EMP_034,James Smith,Marketing,MGR_04
+EMP_035,Alexander Moore,Enterprise Sales,MGR_07
+EMP_036,Maria Johnson,Sales,MGR_02
+EMP_037,Michael Garcia,Marketing,MGR_04
+EMP_038,Elena Thomas,enterprise sales,MGR_02
+EMP_039,Michael Moore,Sales,MGR_02
+EMP_040,Olivia Ivanova,Marketing,MGR_05
+EMP_041,Sofia Ivanova,Sales,MGR_03
+EMP_042,Stefan Dimitrov,Sales,MGR_03
+EMP_043,Victor Dimitrov,Marketing,MGR_08
+EMP_044,Daniel Thomas,Online Sales,MGR_02
+EMP_045,Victor Dimitrov,Online Sales,MGR_02
