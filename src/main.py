@@ -2,10 +2,20 @@ import pandas as pd
 from pathlib import Path
 from clean_validate_data import *
 
-file_name = input("Enter File Name: ")
+def get_input_file():
+    while True:
+        file_name = input("Enter File Name: ")
 
-INPUT_FILE = Path(f"data/{file_name}.csv")
-OUTPUT_FILE = Path(f"data/cleaned_data_{file_name}.csv")
+        input_file = Path(f"data/{file_name}.csv")
+        output_file = Path(f"data/cleaned_data_{file_name}.csv")
+
+        if input_file.exists():
+            return input_file, output_file
+
+        print('File not found. Please check the file name, and that the file is located in the "data" folder and try again.')
+
+
+INPUT_FILE, OUTPUT_FILE = get_input_file()
 
 
 def main():
